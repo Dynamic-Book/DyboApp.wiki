@@ -5,4 +5,5 @@
 * [Personal Dynamic Media](https://drive.google.com/file/d/0B-H15xTczFxPMEE0bGpHZkpURDQ/view?usp=sharing&resourcekey=0-NbM-h8VQdjYa4obO-551cw), A. Kay, 1977
 * [Personal Dynamic Media](https://drive.google.com/file/d/1YuyJ1i_gLvab7Xnh9u3E4pzN8_-dccXh/view?usp=sharing), A. Kay, A. Goldberg, 1977
 * [Programming Your Own Computer](https://tinlizzie.org/VPRIPapers/Alan-Kay-World-Book-Encyc-1979.pdf), A. Kay, 1979
+* [The Real Computer Revolution Hasn’t Happened Yet](https://drive.google.com/file/d/0B-H15xTczFxPN1VIaFlxUUJSVEk/view?usp=sharing&resourcekey=0-zNly-5mBzsoHY2oF20PTIg), A. Key, 2007
 * [Active Essay on the Web](https://drive.google.com/drive/u/0/folders/0B-H15xTczFxPcXVVYk1WWGVQQXM?resourcekey=0-eBXkqRbkcwGBrvoxMV07NQ), T. Yamamiya, A. Warth, T. Kaehler, 2009
