@@ -1,5 +1,6 @@
 ## Dynabook
 * [Afterword: What is a Dynabook?](https://drive.google.com/file/d/1-RLTLW0pcMs26AYyWk2_Gv3CZnVEnuQ1/view?usp=sharing), A Kay
+* [Personal Computing](https://michaelnotebook.com/notes/kay/Personal_Computing_1975.pdf), A. Kay, 1975
 * [A Personal Computer for Children of All Ages](https://drive.google.com/file/d/0B-H15xTczFxPSlE4OGkzcHBYTGM/view?usp=sharing&resourcekey=0-muT8uGi9rqvjF1wqBVGe_Q), A. Kay, 1972
 ## Dynamic Media
 * [Personal Dynamoc Media (complete report)](https://worrydream.com/refs/Kay_1976_-_Personal_Dynamic_Media_(LRG).pdf)
