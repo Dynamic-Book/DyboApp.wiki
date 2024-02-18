@@ -1,4 +1,4 @@
 Reading related to the idea of user programming and scripting of model. Mainly through DSL and/or specific environment (think DrGeo).
 
-* [An Environment for Literate Programming](https://dl.acm.org/doi/pdf/10.1145/74878.74912]
+* [An Environment for Literate Programming](https://dl.acm.org/doi/pdf/10.1145/74878.74912)
 * [Why Smallltalk?](https://dl.acm.org/doi/pdf/10.1145/226239.226260)
