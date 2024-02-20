@@ -1,6 +1,6 @@
 ## Babelsberg
-* [Developing a Formal Semantics for Babelsberg: A Step-by-Step Approach] (https://homes.cs.washington.edu/~borning/papers/felgentreff-vpri-tr-2014-002.pdf), T. Felgentreff, 2014
-*[Babelsberg: Specifying and Solving Constraints on Object Behavior](https://tinlizzie.org/VPRIPapers/tr2013001_babelsberg.pdf), T. Felgentreff, 2013
+* [Developing a Formal Semantics for Babelsberg: A Step-by-Step Approach](https://homes.cs.washington.edu/~borning/papers/felgentreff-vpri-tr-2014-002.pdf), T. Felgentreff, 2014
+* [Babelsberg: Specifying and Solving Constraints on Object Behavior](https://tinlizzie.org/VPRIPapers/tr2013001_babelsberg.pdf), T. Felgentreff, 2013
 
 ## Thinglabs
 * [Thinglab -- A Constraint Oriented Simulation Laboratory](https://constraints.cs.washington.edu/ui/thinglab-tr.pdf), A. Borning, 1979
