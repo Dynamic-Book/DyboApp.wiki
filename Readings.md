@@ -1,4 +1,5 @@
+* [[Constraint Systems]]
 * [[Douglas Engelbart]]
-* [[Programming and Scripting]]
 * [[Dynabook and Dynamic Media]]
+* [[Programming and Scripting]]
 * [[Misc Reading]]
