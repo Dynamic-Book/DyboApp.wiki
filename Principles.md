@@ -14,5 +14,11 @@
 
 * **Smalltalk kit**, specific set of interacting objects and theways in which those objects relate to one another, and how they can be accessed and refined. I also use the term **modeling* rather than **programming,** since, as you now know, creating, sharing, and challenging the veracity of models comprises a particular approach to learning
 
-*So an important quality of this kit (Programming by Rehearsal) is that it is always working, always displaying what the model
+* So an important quality of this kit (Programming by Rehearsal) is that it is always working, always displaying what the model
 represents.
+
+* What also makes **ThingLab** Smalltalk kit so interesting is its view that constraints, whether equations to be
+solved or relations to be maintained, can express partial information, can be combined with other
+constraints, can be general purpose in the sense of their properties, are declarative, and can be
+searched and experimented with. So, these represent an important class of base objects we would
+need in a modeling environment.
