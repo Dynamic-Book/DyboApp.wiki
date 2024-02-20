@@ -8,7 +8,7 @@
 
 * Bent the GUI to the task the user needs to conduct.
 
-* Models & Users : parameterized it (_model), study it (hello Smalltalk), modify it (hello again Smalltalk), then create new one.
+* **Models & Users** : parameterized it (_model_), study it (_hello Smalltalk_), modify it (_hello again Smalltalk_), then create new one.
 
 ## Adele's quotes
 Extracted from her presentation at Camp Smalltalk 50th Anniversary.
