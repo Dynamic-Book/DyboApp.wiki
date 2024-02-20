@@ -1,4 +1,4 @@
-* To have a lot of systems for the users to experiment with.
+* To have a lot of systems -- models -- for the users to experiment with.
 
 * Set the things simple enough so you can iterate often for a small additional cost.
 
