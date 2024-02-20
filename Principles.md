@@ -8,6 +8,8 @@
 
 * Bent the GUI to the task the user needs to conduct.
 
+* Models & Users : parameterized it (_model), study it (hello Smalltalk), modify it (hello again Smalltalk), then create new one.
+
 ## Adele's quotes
 Extracted from her presentation at Camp Smalltalk 50th Anniversary.
 * The context of a learning environment based on modeling is as much about understanding how an existing model works, as it is constructing a new model. As a consequence, the ability to read an implementation **matters** -- Hello Smalltalk.
