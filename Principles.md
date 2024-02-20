@@ -9,7 +9,7 @@
 * Bent the GUI to the task the user needs to conduct.
 
 ## Adele's quotes
-
+Extracted from her presentation at Camp Smalltalk 50th Anniversary.
 * The context of a learning environment based on modeling is as much about understanding how an existing model works, as it is constructing a new model. As a consequence, the ability to read an implementation **matters** -- Hello Smalltalk.
 
 * **Smalltalk kit**, specific set of interacting objects and theways in which those objects relate to one another, and how they can be accessed and refined. I also use the term **modeling* rather than **programming,** since, as you now know, creating, sharing, and challenging the veracity of models comprises a particular approach to learning
