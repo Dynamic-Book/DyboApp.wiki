@@ -1,12 +1,15 @@
-To have a lot of systems for the users to experiment with.
+* To have a lot of systems for the users to experiment with.
 
-Set the things simple enough so you can iterate often for a small
-additional cost.
+* Set the things simple enough so you can iterate often for a small additional cost.
 
-GUI design principle : **Doing** (body centered) with **Images**
-(visually centered) makes **Symbols** (symbolically centered).
+* GUI design principle : **Doing** (body centered) with **Images** (visually centered) makes **Symbols** (symbolically centered).
 
-Touching is **grounding**, seeing is **recognizing**, language is
-**understanding**.
+* Touching is **grounding**, seeing is **recognizing**, language is **understanding**.
 
-Bent the GUI to the task the user needs to conduct.
+* Bent the GUI to the task the user needs to conduct.
+
+## Adele's quotes
+
+* The context of a learning environment based on modeling is as much about understanding how an existing model works, as it is constructing a new model. As a consequence, the ability to read an implementation **matters**. (Hello Smalltalk)
+
+* **Smalltalk kit**, specific set of interacting objects and theways in which those objects relate to one another, and how they can be accessed and refined. I also use the term **modeling* rather than **programming,** since, as you now know, creating, sharing, and challenging the veracity of models comprises a particular approach to learning
