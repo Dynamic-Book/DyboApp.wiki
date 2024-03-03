@@ -1,1 +1,2 @@
 * [[One Dollar Recognizer|https://github.com/yoshikiohshima/Squeak-1Dollar-Recognizer]]. A unistroke gesture recognizer written for Squeak
+* [[Personal Programming|https://folk.universitetetioslo.no/trygver]] by Trygver
