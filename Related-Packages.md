@@ -1,0 +1,1 @@
+* [[One Dollar Recognizer|https://github.com/yoshikiohshima/Squeak-1Dollar-Recognizer]]
