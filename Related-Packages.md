@@ -1,1 +1,1 @@
-* [[One Dollar Recognizer|https://github.com/yoshikiohshima/Squeak-1Dollar-Recognizer]]
+* [[One Dollar Recognizer|https://github.com/yoshikiohshima/Squeak-1Dollar-Recognizer]]. A unistroke gesture recognizer written for Squeak
