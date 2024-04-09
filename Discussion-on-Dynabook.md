@@ -1,0 +1,131 @@
+(2024-04-08)
+
+https://mitpress.mit.edu/9780262537445/the-charisma-machine/
+OLPC, 2005
+
+# Hardware
+1. What hardware is envisaged?
+
+RISC V architecture. It is, to my knowledge, the hardware as close as
+possible to free software. Nevertheless software should be portable to
+any hardware platform GNU/Linux can operate on.
+
+You will want the Dynabook hardware be assembled locally, to integrate
+it the local economy.
+
+1. How owns the devices?
+
+TBD.
+
+My point of view is it should belong to the users, students and
+teacher.
+
+1. What if the student or the teacher chooses to use their own device?
+
+The dynabook app will be portable but no hardware+software will match
+the expectation of the Dynabook. So unlikely. I don't bring my laptop
+in my classrooms, I use what is there. No reason to be different.
+
+Nevertheless, as the Dyanbook app is portable, teacher could use it at
+home, in their own device if it fells more appropriate, for example to
+create new dynamic knowledge model or to script existing one.
+
+You know, as a free software user, that existing devices are also
+restraining the freedom of the user. Alan Kay wrote a note about that,
+it is worth reading.
+https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/
+
+
+1. Is this a continuation of the OLPC 2005 idea? What is different
+now?
+
+NO, it is not a contunation of OLPC. OLPC was intended for developing
+countries, something I don't fell at ease with.
+
+Dynabook is for **developed countries** which have different problematic
+than developing ones. Take a look at the first paragraph at
+https://github.com/hilaire/dynabook/blob/main/resources/doc/An%20ordinary%20back-to-school%20season.md
+
+Therefore, Dynabook intend is to replace all this paper materials, notebooks
+and textbooks, with a vehicle to represent knowledge in dynamic forms.
+
+The device will operate differently than OLPC. It will not try to be a
+mini-laptop, with the same kind of applications (logo, spreadsheet,
+text writer, etc). The closest thing you can imagine is a paper
+notebook where user writes document with an electronic pen and integrate in such a
+document dynamic knowledge models (think a drgeo sketch).
+
+It is a tool to represent knowledge -- as done with paper notebook and
+textbook -- but with dynamic models.
+
+The core of the pedagogical dimension of the dynabook is to have such
+dynamic knowledge models (think DrGeo) the teacher can rely on and
+integrate to her document. This integration will be materialized
+through a library of existing scripts of those models (think DrGeo
+Smalltak Sketch) or though script of her own, adapted from existing
+ones or newly edited ones (think the DrGeo Smalltalk Sketch Editor).
+
+My intend is to use Cuis-Smalltalk as the main vehicle to do that.
+
+In one aspect, thus existing and pre-developed models will be
+parameterized or programmed with Smalltalk code (it is what Smalltak
+was designed for). A user not interested in scripting will just use the library
+of existing ones, a curious user will learn from existing scripts and
+creates its own.
+
+One big difference with OLPC is it was targeting the learner. Dynabook
+is for both teacher and learner.
+
+
+# Software
+
+1. Is it multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
+
+Do we really care?
+
+1. Who installs the Operating System in the device?
+
+TBD. Depends on deployment policy I guess.
+
+1. Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
+
+TBD
+
+1. Is the app integrated with a learning environment?
+
+Sort of, but with gateway.
+
+
+1. Who pays for the development?
+
+TBD. Ideally all public institutions, through subscriptions,
+donations, delegations or what suite their own constraints. Should be
+flexible so all can participate to such a free software and hardware
+project.
+
+
+1. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
+
+TBD locally.
+
+
+# Usage
+
+1. What age are the students supposed to be?
+
+Late primary school and secondary I and II.
+
+1. What subjects (geometry...) can be explored with the app? Are activities available?
+
+All taught subjects with dedicated dynamic knowledge model.
+
+1. Where do they use the app? (IT lab, classroom, home, all of them?)
+
+Classroom & home
+
+1. What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
+
+TBD locally.
+
+
+
