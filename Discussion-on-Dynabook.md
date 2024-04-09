@@ -17,11 +17,15 @@ it the local economy.
 
 **---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that a pen is essential. Is that a pedagogical point? Can you develop that?
 
-**---HF**:
+**---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
 
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
+Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbook and notebook, very often done simultaneously. In any meant to be useful electronic device for education, this consideration should be taken seriously and central to the user experience.
+
+Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface spli in two for simultaneous reading and writing. 
+
 
 **---HF**:
 
