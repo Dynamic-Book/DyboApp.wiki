@@ -31,7 +31,7 @@ Nevertheless, as the Dyanbook app is portable, teacher could use it at
 home, in their own device if it fells more appropriate, for example to
 create new dynamic knowledge model or to script existing one.
 
-I wrote a sort of [step-by-step plan](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#a1-development-schedule).
+I wrote a sort of [step-by-step plan](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#a1-development-schedule) where the application is tested on existing school devices. In my school every classroom is equipped with GNU/Linux computer, screen tablet and beamer; it is then possible to test on daily usage the Dynabook App.
 
 ### Is this a continuation of the OLPC 2005 idea? What is different now?
 
