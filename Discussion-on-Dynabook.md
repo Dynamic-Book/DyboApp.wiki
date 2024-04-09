@@ -13,7 +13,7 @@ it the local economy.
 
 **---JR**: Can you give more information about the idea of using RISC V hardware? I can sympathise with the idea of free hardware but using uncommon hardware without support of the main distros would make the initial situation much harder for everybody. Besides, the experience with (perceived as) substandard-quality hardware was one of the problems with OLPC and the Spanish initiatives. We would have to analyze the reasons why former experiences failed before starting a new one.
 
-**---HF**:
+**---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
 
 **---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that a pen is essential. Is that a pedagogical point? Can you develop that?
 
