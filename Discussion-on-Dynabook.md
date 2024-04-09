@@ -10,33 +10,32 @@ RISC V architecture. It is, to my knowledge, the hardware as close as
 possible to free software. Nevertheless software should be portable to
 any hardware platform GNU/Linux can operate on.
 You will want the Dynabook hardware be assembled locally, to integrate
-it the local economy.
+it to the local economy.
 
 ### How owns the devices?
 
 TBD. My point of view is it should belong to the users, students and
-teacher.
+teachers.
 
 ### What if the student or the teacher chooses to use their own device?
 
-The dynabook app will be portable but no hardware+software will match
+The Dynabook app will be portable but likely few hardware+software will match
 the expectation of the Dynabook. So unlikely. I don't bring my laptop
 in my classrooms, I use what is there. No reason to be different.
+
+You know, as a free software user, that existing devices are also
+restraining the freedom of the user. [Alan Kay wrote an article in the Time magazine](https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/) about that,
+it is worth reading.
 
 Nevertheless, as the Dyanbook app is portable, teacher could use it at
 home, in their own device if it fells more appropriate, for example to
 create new dynamic knowledge model or to script existing one.
 
-You know, as a free software user, that existing devices are also
-restraining the freedom of the user. Alan Kay wrote a note about that,
-it is worth reading.
-https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/
+I wrote a sort of [step-by-step plan](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#a1-development-schedule).
 
+### Is this a continuation of the OLPC 2005 idea? What is different now?
 
-### Is this a continuation of the OLPC 2005 idea? What is different
-now?
-
-NO, it is not a contunation of OLPC. OLPC was intended for developing
+NO, it is not a continuation of OLPC. OLPC was intended for developing
 countries, something I don't fell at ease with.
 
 Dynabook is for **developed countries** which have different problematic
@@ -48,7 +47,7 @@ and textbooks, with a vehicle to represent knowledge in dynamic forms.
 
 The device will operate differently than OLPC. It will not try to be a
 mini-laptop, with the same kind of applications (logo, spreadsheet,
-text writer, etc). The closest thing you can imagine is a paper
+text writer, etc) and unease of use. The closest thing you can imagine is a paper
 notebook where user writes document with an electronic pen and integrate in such a
 document dynamic knowledge models (think a drgeo sketch).
 
