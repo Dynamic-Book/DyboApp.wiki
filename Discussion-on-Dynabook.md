@@ -3,24 +3,21 @@
 https://mitpress.mit.edu/9780262537445/the-charisma-machine/
 OLPC, 2005
 
-# Hardware
-1. What hardware is envisaged?
+## Hardware
+### What hardware is envisaged?
 
 RISC V architecture. It is, to my knowledge, the hardware as close as
 possible to free software. Nevertheless software should be portable to
 any hardware platform GNU/Linux can operate on.
-
 You will want the Dynabook hardware be assembled locally, to integrate
 it the local economy.
 
-1. How owns the devices?
+### How owns the devices?
 
-TBD.
-
-My point of view is it should belong to the users, students and
+TBD. My point of view is it should belong to the users, students and
 teacher.
 
-1. What if the student or the teacher chooses to use their own device?
+### What if the student or the teacher chooses to use their own device?
 
 The dynabook app will be portable but no hardware+software will match
 the expectation of the Dynabook. So unlikely. I don't bring my laptop
@@ -36,7 +33,7 @@ it is worth reading.
 https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/
 
 
-1. Is this a continuation of the OLPC 2005 idea? What is different
+### Is this a continuation of the OLPC 2005 idea? What is different
 now?
 
 NO, it is not a contunation of OLPC. OLPC was intended for developing
@@ -77,26 +74,26 @@ One big difference with OLPC is it was targeting the learner. Dynabook
 is for both teacher and learner.
 
 
-# Software
+## Software
 
-1. Is it multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
+### Is it multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
 
 Do we really care?
 
-1. Who installs the Operating System in the device?
+### Who installs the Operating System in the device?
 
 TBD. Depends on deployment policy I guess.
 
-1. Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
+### Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
 TBD
 
-1. Is the app integrated with a learning environment?
+### Is the app integrated with a learning environment?
 
 Sort of, but with gateway.
 
 
-1. Who pays for the development?
+### Who pays for the development?
 
 TBD. Ideally all public institutions, through subscriptions,
 donations, delegations or what suite their own constraints. Should be
@@ -104,28 +101,25 @@ flexible so all can participate to such a free software and hardware
 project.
 
 
-1. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
+### Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
 TBD locally.
 
 
-# Usage
+## Usage
 
-1. What age are the students supposed to be?
+### What age are the students supposed to be?
 
 Late primary school and secondary I and II.
 
-1. What subjects (geometry...) can be explored with the app? Are activities available?
+### What subjects (geometry...) can be explored with the app? Are activities available?
 
 All taught subjects with dedicated dynamic knowledge model.
 
-1. Where do they use the app? (IT lab, classroom, home, all of them?)
+### Where do they use the app? (IT lab, classroom, home, all of them?)
 
 Classroom & home
 
-1. What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
+### What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
 TBD locally.
-
-
-
