@@ -148,7 +148,9 @@ project.
 
 **---JR**: Can you explain what a *dynamic knowledge model* is?
 
-**---HF**: 
+**---HF**: It is a model representing a media of some knowledge you can interact with. Two basic examples of dynamic knowledge models are a digital image in very high resolution and a digital sound track. The images are numerous in a paper textbook, however, contrary to digital image, you can't zoom-in to discover additional details.
+A More elaborated example of a dynamic knowledge model is a DrGeo sketch, designed with a script for example, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The knowledge model itself relies on an interactive geometry engine.
+Technically all these views are Morph instance representing the underneath model. The Morphs offer common way to interact with and be integrated in the handwritten document.
 ______________________________________________________________________
 
 # Some links
