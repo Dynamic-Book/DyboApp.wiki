@@ -50,8 +50,7 @@ it is worth reading it.
 
 **---JR**: I'm not convinced by the idea that the teacher will use "what is there", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
 
-**---HF**: 
-
+**---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. Oh yes, may be they would like to continue enjoying the hand writing experience.
 **---JR**: Is this a continuation of the OLPC 2005 idea? What is different
 now?
 
