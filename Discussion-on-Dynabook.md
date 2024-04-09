@@ -22,9 +22,10 @@ it the local economy.
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
+
 Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbook and notebook, very often done simultaneously. In any meant to be useful electronic device for education, this consideration should be taken seriously and central to the user experience.
 
-Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface spli in two for simultaneous reading and writing. 
+Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface split in two for simultaneous reading and writing. 
 
 
 **---HF**:
