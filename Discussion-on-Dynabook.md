@@ -23,18 +23,13 @@ it the local economy.
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
 
-Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbook and notebook, very often done simultaneously. In any meant to be useful electronic device for education, this consideration should be taken seriously and central to the user experience.
+**---HF**: Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbook and notebook, very often done simultaneously. In any meant **[sorry?]** to be useful electronic device for education, this consideration should be taken seriously and central to the user experience.
 
 Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface split in two for simultaneous reading and writing. 
 
-
-**---HF**:
-
 **---JR**: Who would own the devices?
 
-**---HF**: TBD.
-
-My point of view is it should belong to the users, students and
+**---HF**: TBD. My point of view is it should belong to the users, students and
 teacher.
 
 **---JR**: What if the student or the teacher chooses to use their own device?
@@ -43,9 +38,9 @@ teacher.
 the expectation of the Dynabook. So unlikely. I don't bring my laptop
 in my classrooms, I use what is there. No reason to be different.
 
-Nevertheless, as the Dyanbook app is portable, teacher could use it at
-home, in their own device if it fells more appropriate, for example to
-create new dynamic knowledge model or to script existing one.
+Nevertheless, as the Dynabook app is portable, the teacher could use it at
+home, in their own device if it feels more appropriate, for example to
+create a new dynamic knowledge model or to script existing one.
 
 You know, as a free software user, that existing devices are also
 restraining the freedom of the user. Alan Kay wrote a note about that,
@@ -53,10 +48,14 @@ it is worth reading it.
 
 [An Interview with Computing Pioneer Alan Kay, April 02, 2013](https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/)
 
+**---JR**: I'm not convinced by the idea that the teacher will use "what is there", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
+
+**---HF**: 
+
 **---JR**: Is this a continuation of the OLPC 2005 idea? What is different
 now?
 
-**---HF**: NO, it is not a continuation of OLPC. OLPC was intended for developing
+**---HF**: No, it is not a continuation of OLPC. OLPC was intended for developing
 countries, something I don't feel at ease with.
 
 Dynabook is for **developed countries** which have different problematic
@@ -94,9 +93,15 @@ is for both teacher and learner.
 
 # Software
 
+**---JR**: What happened to DrGeo? Isn't this a new rebirth of DrGeo?
+
 **---JR**: Is it multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
 
 **---HF**: Do we really care?
+
+**---JR**: Yes we do, if we want it used it's a point that has to be answered. And I find a passive usage by the students, who definitely prefer to use mobile phones as their main tool, won't they be able to create or modify activities?
+
+**---HF**: 
 
 **---JR**: Who installs the Operating System in the device?
 
@@ -139,6 +144,9 @@ project.
 
 **---HF**: TBD locally.
 
+**---JR**: Can you explain what a *dynamic knowledge model* is?
+
+**---HF**: 
 ______________________________________________________________________
 
 # Some links
