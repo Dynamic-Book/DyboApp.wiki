@@ -21,9 +21,11 @@ it the local economy.
 
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
-![](kays_dynabook.png)
+![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
 
-**---JR**: Who owns the devices?
+**---HF**:
+
+**---JR**: Who would own the devices?
 
 **---HF**: TBD.
 
