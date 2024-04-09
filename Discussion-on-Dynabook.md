@@ -101,7 +101,7 @@ is for both teacher and learner.
 
 **---JR**: Yes we do, if we want it used it's a point that has to be answered. And I find a passive usage by the students, who definitely prefer to use mobile phones as their main tool, won't they be able to create or modify activities?
 
-**---HF**: 
+**---HF**: Main activities on Dynabook will be through handwriting, as done with a paper notebook. The pen gives a level of freedom to explore and to express ideas and thoughts unmatched by the restraining space of a phone screen or a computer keyboard. Nevertheless, there is no reason a student can't use their own phone when it is appropriate, and they will do so. However, trying to use handwriting on a phone, is like writing a dissertation on a stamp.
 
 **---JR**: Who installs the Operating System in the device?
 
