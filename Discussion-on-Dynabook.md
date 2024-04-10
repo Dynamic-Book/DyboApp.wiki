@@ -62,7 +62,7 @@ Dynabook is for **developed countries** which have different problematic
 than developing ones. Take a look at the first paragraph at
 [An ordinary back-to-school season](https://github.com/hilaire/dynabook/blob/main/resources/doc/An%20ordinary%20back-to-school%20season.md).
 
-Therefore, Dynabook intends to replace all this paper materials, notebooks
+Therefore, Dynabook intends to replace all these paper materials, notebooks
 and textbooks, with a vehicle to represent knowledge in dynamic forms.
 
 The device will operate differently than OLPC. It will not try to be a
@@ -93,9 +93,28 @@ is for both teacher and learner.
 
 # Software
 
-**---JR**: What happened to DrGeo? Isn't this a new rebirth of DrGeo?
+**---JR**: What happened to DrGeo? Isn't this a new rebirth of DrGeo? Or does it live underneath, in the scripts de app runs?
 
-**---JR**: Is it multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
+**---HF**: 
+
+**---JR**: Reading your docs
+
+> Any serious Dynabook realization should be considered as a *cash register of education* (...)
+> A dedicated hardware and software environment for a meaningful use in education (...)
+> A vehicle for dynamic models of knowledge the user can design and/or operate on
+
+This is too generic, all constructivist educational software since Papert and Kay would be included. What's new? What's different now? Do you have anything to say about why the older proposals didn't succeed?
+
+**---HF**: 
+
+**---JR**: Can you explain what a *dynamic knowledge model* is?
+
+**---HF**: It is a model representing a media of some knowledge you can interact with. Two basic examples of dynamic knowledge models are a digital image in very high resolution and a digital sound track. The images are numerous in a paper textbook, however, contrary to digital image, you can't zoom-in to discover additional details.
+
+A More elaborated example of a dynamic knowledge model is a DrGeo sketch, designed with a script for example, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The knowledge model itself relies on an interactive geometry engine.
+Technically all these views are Morph instances representing the underneath model. The Morphs offer a common way to interact with and be integrated in the handwritten document.
+
+**---JR**: Is your project multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
 
 **---HF**: Do we really care?
 
@@ -105,7 +124,7 @@ is for both teacher and learner.
 
 With few extra effort, the Dynabook app itself can be be made to work mostly identically on mobile devices. It was done more than 10 years ago with Dr. Geo on [Android tablet](https://www.dailymotion.com/video/xorui4) and [iPad iOS](https://www.dailymotion.com/video/xnp91c).
 
-**---JR**: Who installs the Operating System in the device?
+**---JR**: Who would install the Operating System in the device?
 
 **---HF**: TBD. Depends on deployment policy I guess.
 
@@ -142,15 +161,18 @@ project.
 
 **---HF**: Classroom & home
 
+**---JR**: Above you have written
+
+> Dynabook intends to replace all these paper materials, notebooks and textbooks
+
+You have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
+
+**---HF**: 
+
 **---JR**: What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
 **---HF**: TBD locally.
 
-**---JR**: Can you explain what a *dynamic knowledge model* is?
-
-**---HF**: It is a model representing a media of some knowledge you can interact with. Two basic examples of dynamic knowledge models are a digital image in very high resolution and a digital sound track. The images are numerous in a paper textbook, however, contrary to digital image, you can't zoom-in to discover additional details.
-A More elaborated example of a dynamic knowledge model is a DrGeo sketch, designed with a script for example, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The knowledge model itself relies on an interactive geometry engine.
-Technically all these views are Morph instance representing the underneath model. The Morphs offer common way to interact with and be integrated in the handwritten document.
 ______________________________________________________________________
 
 # Some links
