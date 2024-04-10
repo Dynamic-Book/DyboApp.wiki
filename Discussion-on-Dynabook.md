@@ -179,7 +179,7 @@ project.
 
 You have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
 
-**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with Dyanbook should continue reading paper book, which is a very different cognitive experience of reading a school textbook.
+**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with it. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with Dyanbook should continue reading paper book. A reader can be emotionally engaged with a book, which is unlikely with a school textbook. The cognitive experiences of reading a school textbook and a book are very different.
 
 **---JR**: What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
