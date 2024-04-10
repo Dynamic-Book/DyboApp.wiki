@@ -105,11 +105,7 @@ is for both teacher and learner.
 
 This is too generic, all constructivist educational software since Papert and Kay would be included. What's new? What's different now? Do you have anything to say about why the older proposals didn't succeed?
 
-**---HF**: These are slide titles of my speech, of course it can't be precise... Please read the [relevant document for details](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp) which I copy the introduction below :
-
-> The cash register is a boring computer designed for efficiency. The Dynabook, both software and hardware, wants to bring this efficiency to teachers and students to manage their job of teaching and learning.
-> The Dynabook App is the main user application of the Dynabook device. It is through this app that teachers and students interact the most. Its features are interconnected to maximize user comfort and to save time. It anticipates the needs of the user according to their location and time of use, at home, school, in which class, and with which students.
-> The pedagogical documents are based on hand annotated pdf documents (with a stylus) and interactive Morphs plugged in when needed. These documents are organized in topics and binders. The plugged Morphs are retrieved from existing libraries or user coded, both are Smalltalk written. The administrative contents are organized in objects described in the Objects chapter, Administrative section. The pedagogical objects are described in the Pedagogical and Document sections.
+**---HF**: These are slide titles of my speech, of course it can't be precise... Please read the [introduction of this document for details](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp). Nevertheless, I don't agree that _all constructivist educational software since Papert and Kay would be included_, Dynabook is not about consutructivism.
 
 I never mention contructivism, but we can discuss about it if you want. First at all, I don't subscribe to the idea of constructivism, it is most of the time an ineffective teaching model. Read my article [Dynabook and its learning models](https://gnu-drgeo.blogspot.com/2018/07/the-dynabook-and-its-learning-models.html).
 
