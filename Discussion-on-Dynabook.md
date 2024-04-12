@@ -140,9 +140,19 @@ Technically all these views are Morph instances representing the underneath mode
 
 With few extra effort, the Dynabook app itself can be be made to work mostly identically on mobile devices. It was done more than 10 years ago with Dr. Geo on [Android tablet](https://www.dailymotion.com/video/xorui4) and [iPad iOS](https://www.dailymotion.com/video/xnp91c).
 
+**---JR**: In one of the slides of your Buenos Aires speech you write, as one of the *iterations* of the project
+
+> Develop Dynabook operating system
+
+I hope this doesn't mean *develop from scratch*, but you might clarify it, above all the point whether the rest of the expected software (document editors, spreadsheets, browsers, gpg keys...) with be present.
+
+**---HF**: 
+
 **---JR**: Who would install the Operating System in the device?
 
 **---HF**: TBD. Depends on deployment policy I guess.
+
+**---JR**: So a proposal must be written.
 
 **---JR**: Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
