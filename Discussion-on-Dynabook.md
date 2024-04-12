@@ -25,7 +25,7 @@ it the local economy.
 
 And writing on paper might have different affordances from writing on a screen. Therefore a prudential gradual introduction of reading and writing on digital devices, taking into account the age of the students, would be my present position. What age are the students supposed to be?
 
----HF: Late primary school and secondary I and II.
+**---HF:** Late primary school and secondary I and II. The good news is Dynabook wants to offer all: handwriting and drawing through its paper object and typing with its virtual keyboard when appropriate.
 
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
