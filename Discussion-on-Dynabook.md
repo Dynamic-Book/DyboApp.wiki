@@ -164,7 +164,8 @@ With few extra effort, the Dynabook app itself can be be made to work mostly ide
 
 I hope this doesn't mean *develop from scratch*, but you might clarify it, above all the point whether the rest of the expected software (document editors, spreadsheets, browsers, gpg keys...) with be present.
 
-**---HF**: 
+**---HF**: This I don't know yet, there are plenty of Linux distribution to be based on. Linux Console only with framebuffer, while good on saving the resource will be too narrow and it will not allow easily the use Web browser and office tool. So it will requires a kind of 
+Window manager to access the Dynabook app and other provided with the machine.
 
 **---JR**: Now some practical considerations. Who would install the Operating System in the device?
 
@@ -172,7 +173,7 @@ I hope this doesn't mean *develop from scratch*, but you might clarify it, above
 
 **---JR**: So a proposal must be written. What would be the ideal deployment?
 
-**---HF**: 
+**---HF**: Deployment is very contextual to how an education system is organized, if there are local human resources in the schools or if it's spread in a geographic area. But may be you can elaborate on the idea?
 
 **---JR**: Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
