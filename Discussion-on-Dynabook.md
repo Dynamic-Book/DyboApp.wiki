@@ -98,8 +98,10 @@ is for both teacher and learner.
 
 **---JR**: The OLPC was both a hardware and a software project, like yours. I can admit that the hardware part was thought for the third world schools and students (and the project continues somehow in Uruguay, not Paraguay, not quite a third world country: [Ceibal](https://es.wikipedia.org/wiki/Ceibal_(Uruguay) ---reading an independent assessment would be great), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
 
-**---HF**: 
+**---HF**: I disagree the OLPC was thought for the third world, my believe is the reality of education in the third world was not considered. The Sugar approach is based on activities, it is a very classic way of using a computer. The main idea -- or more likely ideal -- was that the learner would not need an adult and he will be able to educate himself with the XO. 
 
+I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometime, only the software is specialized. I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device. The Dynabook aim is to be the cash register of education. Not put upside down the way teaching is organized
+As such, at first you want to examine what is happening in the classroom, what tools are used.
 **---JR**: About the **reading** skill. Above you have written
 
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
