@@ -19,6 +19,12 @@ it the local economy.
 
 **---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
 
+**---JR**: Well, the search is inconclusive [Which modality results in superior recall for students: Handwriting, typing, or drawing?](https://jowr.org/index.php/jowr/article/view/963):
+
+> Overall, the evidence did not suggest that the mechanisms involved in handwriting led to better free recall than those involved in typing.
+
+And writing on paper might have different affordances from writing on a screen.
+
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
@@ -95,9 +101,9 @@ is for both teacher and learner.
 
 **---JR**: What happened to DrGeo? Isn't this a new rebirth of DrGeo? Or does it live underneath, in the scripts de app runs?
 
-**---HF**: DrGeo exists as a standalone application of its own. In the Dyanbook device, I envision it will continue to exist as a standalone application of its own, but also as an integrated part to the Dynabook application, through sketches designed by Smalltalk code. DrGeo is also my laboratory to explore new idea as the Smalltalk Sketch and associated GUI design. A DrGeo sketch designed with Smalltalk code is an example of a dynamic knowledge model related to geometry. DrGeo is really my test bed to see how you will want the tooling be arranged to let teachers design dynamic knowledge models: How will be arranged the code editor? What contextual help? Do we want it in local language? So far, there are several domains I am not satisfied like the debugging experience of Smalltalk Sketch and how the integrated documentation is designed.
+**---HF**: DrGeo exists as a standalone application of its own. In the Dynabook device, I envision it will continue to exist as a standalone application of its own, but also as an integrated part to the Dynabook application, through sketches designed by Smalltalk code. DrGeo is also my laboratory to explore new ideas as the Smalltalk Sketch and associated GUI design. A DrGeo sketch designed with Smalltalk code is an example of a dynamic knowledge model related to geometry. DrGeo is really my test bed to see how you will want the tooling be arranged to let teachers design dynamic knowledge models: How will the code editor be arranged? What contextual help? Do we want it in local language? So far, there are several domains I am not satisfied with like the debugging experience of Smalltalk Sketch and how the integrated documentation is designed.
 
-DrGeo is quite a complex application because you have both the dynamic knowledge model (in the field of euclidean geometry) and the whole GUI to build the sketch with mouse and clic operations. However, it is possible to build much simpler application with only its dynamic knowledge model and its public Smalltalk interface to script it. This make the whole application smaller. Most dynamic knowledge models taught in school should be developed like that.
+DrGeo is quite a complex application because you have both the dynamic knowledge model (in the field of euclidean geometry) and the whole GUI to build the sketch with mouse and clic operations. However, it is possible to build a much simpler application with only its dynamic knowledge model and its public Smalltalk interface to script it. This makes the whole application smaller. Most dynamic knowledge models taught in school should be developed like that.
 
 **---JR**: Reading your docs
 
