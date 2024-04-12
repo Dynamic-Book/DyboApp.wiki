@@ -59,7 +59,7 @@ it is worth reading it.
 
 **---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. Oh yes, may be they would like to continue enjoying the hand writing experience.
 
-**---JR**: Is this a continuation of the OLPC 2005 idea? What is different now?
+**---JR**: Is this a continuation of the **OLPC** 2005 idea? What is different now?
 
 **---HF**: No, it is not a continuation of OLPC. OLPC was intended for developing countries, something I don't feel at ease with.
 
@@ -96,7 +96,7 @@ create their own.
 One big difference with OLPC is it was targetting the learner. Dynabook
 is for both teacher and learner.
 
-**---JR**: The OLPC was both a hardware and a software project, like yours. I can admit that the hardware part was thought for the third world schools and students (and the project continues somehow in Uruguay, not Paraguay, not a third world country), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
+**---JR**: The OLPC was both a hardware and a software project, like yours. I can admit that the hardware part was thought for the third world schools and students (and the project continues somehow in Uruguay, not Paraguay, not quite a third world country: [Ceibal](https://es.wikipedia.org/wiki/Ceibal_(Uruguay) ---reading an independent assessment would be great), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
 
 **---HF**: 
 
