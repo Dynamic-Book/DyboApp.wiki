@@ -2,7 +2,7 @@
 
 # Hardware
 
-**---JR**: What hardware is envisaged?
+**---JR**: Let's start with the hardware, the Dynabook device. What hardware is envisaged?
 
 **---HF**: RISC V architecture. It is, to my knowledge, the hardware as close as
 possible to free software. Nevertheless software should be portable to
@@ -11,7 +11,7 @@ any hardware platform GNU/Linux can operate on.
 You will want the Dynabook hardware be assembled locally, to integrate
 it the local economy.
 
-**---JR**: Can you give more information about the idea of using RISC V hardware? I can sympathise with the idea of free hardware but using uncommon hardware without support of the main distros would make the initial situation much harder for everybody. Besides, the experience with (perceived as) substandard-quality hardware was one of the problems with OLPC and the Spanish initiatives. We would have to analyze the reasons why former experiences failed before starting a new one.
+**---JR**: Can you give more information about the idea of using RISC V hardware? I can sympathise with the idea of free hardware but using uncommon hardware without support of the main distros and operating systems would make the initial situation much harder for everybody. Besides, the experience with (perceived as) substandard-quality hardware was one of the problems with OLPC and the Spanish initiatives. We would have to analyze the reasons why former experiences failed before starting a new one.
 
 **---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
 
@@ -23,7 +23,9 @@ it the local economy.
 
 > Overall, the evidence did not suggest that the mechanisms involved in handwriting led to better free recall than those involved in typing.
 
-And writing on paper might have different affordances from writing on a screen.
+And writing on paper might have different affordances from writing on a screen. Therefore a prudential gradual introduction of reading and writing on digital devices, taking into account the age of the students, would be my present position. What age are the students supposed to be?
+
+---HF: Late primary school and secondary I and II.
 
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
@@ -33,7 +35,17 @@ And writing on paper might have different affordances from writing on a screen.
 
 Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface split in two for simultaneous reading and writing. 
 
-**---JR**: Who would own the devices?
+**---JR**: Above you have written
+
+> Dynabook intends to replace all these paper materials, notebooks and textbooks
+
+and you have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
+
+**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with it. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with a Dynabook should continue reading paper books. A reader can be emotionally engaged with a book, which is unlikely with a school textbook. The cognitive experiences of reading a school textbook and a book are very different.
+
+**---JR**: Are you familiar with the digital-textbooks-only experiences around the world? I don't think they are successful without nuances. You have to take into consideration many aspects, the age of the students again, but also cultural aspects, their ability... There's not a simple generalizable solution.
+
+**---JR**: I suppose you imagine a situation in which each student has their Dynabook. Who would own the devices?
 
 **---HF**: TBD. My point of view is it should belong to the users, students and
 teacher.
@@ -162,7 +174,7 @@ I hope this doesn't mean *develop from scratch*, but you might clarify it, above
 
 **---HF**: Sort of, but with a gateway.
 
-**---JR**: Who pays for the development?
+**---JR**: Who would pay for the development?
 
 **---HF**: TBD. Ideally all public institutions, through subscriptions,
 donations, delegations or what suites their own constraints. Should be
@@ -173,12 +185,6 @@ project.
 
 **---HF**: TBD locally.
 
-# Usage
-
-**---JR**: What age are the students supposed to be?
-
-**---HF**: Late primary school and secondary I and II.
-
 **---JR**: What subjects (geometry...) can be explored with the app? Are activities available?
 
 **---HF**: All taught subjects with dedicated dynamic knowledge model.
@@ -186,14 +192,6 @@ project.
 **---JR**: Where do they use the app? (IT lab, classroom, home, all of them?)
 
 **---HF**: Classroom & home
-
-**---JR**: Above you have written
-
-> Dynabook intends to replace all these paper materials, notebooks and textbooks
-
-You have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
-
-**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with it. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with Dyanbook should continue reading paper book. A reader can be emotionally engaged with a book, which is unlikely with a school textbook. The cognitive experiences of reading a school textbook and a book are very different.
 
 **---JR**: What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
