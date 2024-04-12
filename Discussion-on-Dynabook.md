@@ -2,7 +2,7 @@
 
 # Hardware
 
-**---JR**: Let's start with the hardware, the Dynabook device. What hardware is envisaged?
+**---JR**: Let's start with the **hardware**, the Dynabook device. What hardware is envisaged?
 
 **---HF**: RISC V architecture. It is, to my knowledge, the hardware as close as
 possible to free software. Nevertheless software should be portable to
@@ -15,7 +15,7 @@ it the local economy.
 
 **---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
 
-**---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that a pen is essential. Is that a pedagogical point? Can you develop that?
+**---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
 
 **---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
 
@@ -35,20 +35,9 @@ And writing on paper might have different affordances from writing on a screen. 
 
 Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface split in two for simultaneous reading and writing. 
 
-**---JR**: Above you have written
-
-> Dynabook intends to replace all these paper materials, notebooks and textbooks
-
-and you have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
-
-**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with it. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with a Dynabook should continue reading paper books. A reader can be emotionally engaged with a book, which is unlikely with a school textbook. The cognitive experiences of reading a school textbook and a book are very different.
-
-**---JR**: Are you familiar with the digital-textbooks-only experiences around the world? I don't think they are successful without nuances. You have to take into consideration many aspects, the age of the students again, but also cultural aspects, their ability... There's not a simple generalizable solution.
-
 **---JR**: I suppose you imagine a situation in which each student has their Dynabook. Who would own the devices?
 
-**---HF**: TBD. My point of view is it should belong to the users, students and
-teacher.
+**---HF**: TBD. My point of view is it should belong to the users, students and teacher.
 
 **---JR**: What if the student or the teacher chooses to use their own device?
 
@@ -70,11 +59,9 @@ it is worth reading it.
 
 **---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. Oh yes, may be they would like to continue enjoying the hand writing experience.
 
-**---JR**: Is this a continuation of the OLPC 2005 idea? What is different
-now?
+**---JR**: Is this a continuation of the OLPC 2005 idea? What is different now?
 
-**---HF**: No, it is not a continuation of OLPC. OLPC was intended for developing
-countries, something I don't feel at ease with.
+**---HF**: No, it is not a continuation of OLPC. OLPC was intended for developing countries, something I don't feel at ease with.
 
 Dynabook is for **developed countries** which have different problematic
 than developing ones. Take a look at the first paragraph at
@@ -109,6 +96,21 @@ create their own.
 One big difference with OLPC is it was targetting the learner. Dynabook
 is for both teacher and learner.
 
+**---JR**: The OLPC was both a hardware and a software project, like yours. I can admit that the hardware part was thought for the third world schools and students (and the project continues somehow in Uruguay, not Paraguay, not a third world country), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
+
+**---HF**: 
+
+**---JR**: About the **reading** skill. Above you have written
+
+> Dynabook intends to replace all these paper materials, notebooks and textbooks
+
+and you have quoted research about the advantages of reading on paper, not on screen. I wonder if the Dynabook should substitute paper textbooks, or whether a balance should be looked for. Anything to say about this?
+
+**---HF**: I think Dynabook should replace both notebooks and school textbooks, and the experience of reading and writing should be excellent with it. Having both Dynabook and paper school textbooks is antinomic. Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook. Kids equipped with a Dynabook should continue reading paper books. A reader can be emotionally engaged with a book, which is unlikely with a school textbook. The cognitive experiences of reading a school textbook and a book are very different.
+
+**---JR**: Are you familiar with the digital-textbooks-only experiences around the world? I don't think they are successful without nuances. You have to take into consideration many aspects, the age of the students again, but also cultural aspects, their ability... There's not a simple generalizable solution.
+
+
 # Software
 
 **---JR**: What happened to DrGeo? Isn't this a new rebirth of DrGeo? Or does it live underneath, in the scripts de app runs?
@@ -133,7 +135,7 @@ To be honest I am neutral to the teaching methods, all approaches should be equa
 
 I prefer to think of dynamic knowledge media inserted in a _traditional notebook_. It will encourage both reading and writing while manipulating media to foster learning. Depending on how the teacher will arrange its contents and learning activities, one or several specific learning models will be engaged. In another learning activities, the same teacher may design differently its activities with other learning models engaged. This is what happens in the classroom, teacher are not stuck to one learning model.
 
-The older proposals, as you wrote it, failed because it was not teacher centered but learner centered with a lot of dazing romance. You want a system to be centered around its main prescriptor, the teacher. This is why in the Dynabook app model I described a dedicated [business model](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#business-objects), taking in consideration some of the professional constraints of the teachers, and the students as well.
+The older proposals, as you wrote it, failed because it was not teacher-centered but learner-centered with a lot of dazing romance. You want a system to be centered around its main prescriptor, the teacher. This is why in the Dynabook app model I described a dedicated [business model](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#business-objects), taking in consideration some of the professional constraints of the teachers, and the students as well.
 
 **---JR**: Can you explain what a *dynamic knowledge model* is?
 
@@ -160,11 +162,13 @@ I hope this doesn't mean *develop from scratch*, but you might clarify it, above
 
 **---HF**: 
 
-**---JR**: Who would install the Operating System in the device?
+**---JR**: Now some practical considerations. Who would install the Operating System in the device?
 
 **---HF**: TBD. Depends on deployment policy I guess.
 
-**---JR**: So a proposal must be written.
+**---JR**: So a proposal must be written. What would be the ideal deployment?
+
+**---HF**: 
 
 **---JR**: Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
@@ -173,6 +177,10 @@ I hope this doesn't mean *develop from scratch*, but you might clarify it, above
 **---JR**: Is the app integrated with a learning environment?
 
 **---HF**: Sort of, but with a gateway.
+
+**---JR**: Can you explain this?
+
+**---HF**: 
 
 **---JR**: Who would pay for the development?
 
