@@ -185,7 +185,7 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---JR**: Can you explain this?
 
-**---HF**: 
+**---HF**: LMS would be used as back up, so maybe you want to use a very basic one. Most of the document exchange between educators and learners will be done in the classroom, on local wlan by direct dynabook to dynabook link.
 
 **---JR**: Who would pay for the development?
 
