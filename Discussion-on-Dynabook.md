@@ -15,10 +15,6 @@ it the local economy.
 
 **---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
 
-**---JR**: Let's speak of the **cash register** metaphor now. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
-
-**---HF**: 
-
 **---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
 
 **---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
@@ -59,7 +55,7 @@ it is worth reading it.
 
 [An Interview with Computing Pioneer Alan Kay, April 02, 2013](https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/)
 
-**---JR**: I'm not convinced by the idea that the teacher will use "what is there", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
+**---JR**: I'm not convinced by the idea that the teacher will use "*what is there*", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
 
 **---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. Oh yes, may be they would like to continue enjoying the hand writing experience.
 
@@ -104,9 +100,13 @@ is for both teacher and learner.
 [Ceibal](https://es.wikipedia.org/wiki/Ceibal_(Uruguay) 
 ---reading an independent assessment would be great), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
 
-**---HF**: I disagree the OLPC was thought for the third world, my believe is the reality of education in the third world was not considered. The Sugar approach is based on activities, it is a very classic way of using a computer. The main idea -- or more likely ideal -- was that the learner would not need an adult and he will be able to educate himself with the XO. 
+**---HF**: I disagree the OLPC was thought for the third world, my believe is the reality of education in the third world was not considered. The Sugar approach is based on activities, it is a very classic way of using a computer. The main idea --- or more likely ideal --- was that the learner would not need an adult and he will be able to educate himself with the XO. 
 
-I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometime, only the software is specialized. I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device. The Dynabook aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be formatted both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing how teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how are organized in the Dynabook the documents, the tasks and the assignments but those are reality both teachers and learners have to deal with, several times a day. Dynabook want to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
+I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometime, only the software is specialized. I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device. The Dynabook aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be formatted both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing how teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how the documents, the tasks and the assignments are organized in the Dynabook but those are the reality both teachers and learners have to deal with, several times a day. Dynabook want to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
+
+**---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
+
+**---HF**: 
 
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
@@ -145,7 +145,7 @@ I prefer to think of dynamic knowledge media inserted in a _traditional notebook
 
 The older proposals, as you wrote it, failed because it was not teacher-centered but learner-centered with a lot of dazing romance. You want a system to be centered around its main prescriptor, the teacher. This is why in the Dynabook app model I described a dedicated [business model](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#business-objects), taking in consideration some of the professional constraints of the teachers, and the students as well.
 
-**---JR**: Can you explain what a *dynamic knowledge model* is?
+**---JR**: Can you explain what a ***dynamic knowledge model*** is?
 
 **---HF**: It is a model representing a media of some knowledge you can interact with. Two basic examples of dynamic knowledge models are a digital image in very high resolution and a digital sound track. The images are numerous in a paper textbook, however, contrary to digital image, you can't zoom-in to discover additional details.
 
@@ -164,20 +164,16 @@ With few extra effort, the Dynabook app itself can be be made to work mostly ide
 
 **---JR**: In one of the slides of your Buenos Aires speech you write, as one of the *iterations* of the project
 
-> Develop Dynabook operating system
+> Develop Dynabook **operating system**
 
 I hope this doesn't mean *develop from scratch*, but you might clarify it, above all the point whether the rest of the expected software (document editors, spreadsheets, browsers, gpg keys...) with be present.
 
-**---HF**: This I don't know yet, there are plenty of Linux distribution to be based on. Linux Console only with framebuffer, while good on saving the resource will be too narrow and it will not allow easily the use Web browser and office tool. So it will requires a kind of 
+**---HF**: This I don't know yet, there are plenty of Linux distribution to be based on. Linux Console only with framebuffer, while good on saving resources will be too narrow and it will not allow easily the use Web browser and office tool. So it will require a kind of 
 Window manager to access the Dynabook app and other provided with the machine.
 
-**---JR**: Now some practical considerations. Who would install the Operating System in the device?
+**---JR**: I still don't get it because some things are implicit and should be mentioned: you don't mean an OS from scratch, are you thinking of some GNU Linux derivative, of starting from some GNU Linux distribution? What should be included? You mention a web browser, an office tool... inside the smalltalk environment or standalone? What else should be included?
 
-**---HF**: TBD. Depends on deployment policy I guess.
-
-**---JR**: So a proposal must be written. What would be the ideal deployment?
-
-**---HF**: Deployment is very contextual to how an education system is organized, if there are local human resources in the schools or if it's spread in a geographic area. But may be you can elaborate on the idea?
+**---HF**: 
 
 **---JR**: Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
@@ -191,6 +187,14 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---HF**: LMS would be used as back up, so maybe you want to use a very basic one. Most of the document exchange between educators and learners will be done in the classroom, on local wlan by direct dynabook to dynabook link.
 
+**---JR**: Now some practical considerations. Who would install the Operating System in the device?
+
+**---HF**: TBD. Depends on deployment policy I guess.
+
+**---JR**: So a proposal must be written. What would be the ideal deployment?
+
+**---HF**: Deployment is very contextual to how an education system is organized, if there are local human resources in the schools or if it's spread in a geographic area. But maybe you can elaborate on the idea?
+
 **---JR**: Who would pay for the development?
 
 **---HF**: TBD. Ideally all public institutions, through subscriptions,
@@ -198,7 +202,11 @@ donations, delegations or what suites their own constraints. Should be
 flexible so all can participate to such a free software and hardware
 project.
 
-**---JR**: Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
+**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what culd be done now?
+
+**---HF**: 
+
+**---JR**: Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
 **---HF**: TBD locally.
 
