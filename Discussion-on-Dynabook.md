@@ -15,6 +15,10 @@ it the local economy.
 
 **---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
 
+**---JR**: Let's speak of the **cash register** metaphor now. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
+
+**---HF**: 
+
 **---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
 
 **---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
