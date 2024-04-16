@@ -106,7 +106,7 @@ I take a different approach by first looking at the existing reality in educatio
 
 **---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
 
-**---HF**: 
+**---HF**: I don't wrote the Dynabook will do only one task. I described the main tool of the Dynabook, the Dynabook app, whose objective is to replace the paper notebook, school textbook, binder, etc. as used today in the classroom. I see no reason a learner could not use Wims with the Dynabook at home for training. 
 
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
@@ -173,7 +173,7 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---JR**: I still don't get it because some things are implicit and should be mentioned: you don't mean an OS from scratch, are you thinking of some GNU Linux derivative, of starting from some GNU Linux distribution? What should be included? You mention a web browser, an office tool... inside the smalltalk environment or standalone? What else should be included?
 
-**---HF**: 
+**---HF**: The Dynabook will be operated by a GNU Linux system, beside the Dynabook app what applications are to be included is still to be determined. And no those will not be inside the Smalltalk windows.
 
 **---JR**: Is the app integrated with the rest of the OS themes? (look, windows, dark/light modes..)
 
@@ -202,9 +202,9 @@ donations, delegations or what suites their own constraints. Should be
 flexible so all can participate to such a free software and hardware
 project.
 
-**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what culd be done now?
+**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what could be done now?
 
-**---HF**: 
+**---HF**: This problem of lobbying is not something an individual can conduct or organize alone. I have no clue to give you, OFSET was created with this idea and failed. Nevertheless, if you stick to the consideration that advocating education institutions to support FLOSS is overwhelming, you end doing nothing. But it is true that at some time, an organization or foundation supporting the Dynabook project will be needed.
 
 **---JR**: Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
