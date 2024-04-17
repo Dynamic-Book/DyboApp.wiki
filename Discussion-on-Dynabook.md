@@ -116,6 +116,8 @@ So you mean that especially designed hardware and software must be created, afte
 
 In the second place we don't think we have the capacity to design hardware from scratch, we can only choose between the hardware options available. And as regards software, only the application layer is realistic.
 
+**---HF**: 
+
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
 
@@ -125,13 +127,13 @@ and you have quoted research about the advantages of reading on paper, not on sc
 
 **---JR**: Are you familiar with the digital-textbooks-only experiences around the world? I don't think they are successful without nuances. You have to take into consideration many aspects, the age of the students again, but also cultural aspects, their ability... There's not a simple generalizable solution.
 
-**--HF**: Yes I know some. The first difficulty is the access to the digital textbook. As one can understand, publishers can not always provide the textbooks on digital form, free to use and to modify on deployed devices. However some publish textbooks under a free documentation license. Such publishers and professional teacher organizations should be favored and involved. However this is an aspect out of the scope of the present Dynabook project. Although deploying Dynabook will not make sense if the involved educational institution has not secured the access to digital textbooks. The second difficulty is "are the devices fit to the task" or is it a tool that degrades the experience of using a textbook?
+**---HF**: Yes I know some. The first difficulty is the access to the digital textbook. As one can understand, publishers can not always provide the textbooks on digital form, free to use and to modify on deployed devices. However some publish textbooks under a free documentation license. Such publishers and professional teacher organizations should be favored and involved. However this is an aspect out of the scope of the present Dynabook project. Although deploying Dynabook will not make sense if the involved educational institution has not secured the access to digital textbooks. The second difficulty is "are the devices fit to the task" or is it a tool that degrades the experience of using a textbook?
 
 **---JR**: It's an issue to discuss whether textbooks in pdf format are an improvement over paper textbooks. Yes, one reduces weight on the backpack and they can be reproduced infinitely, but the psychological proprieties and affordances of interacting with them are different, and they keep on being closed external resources neither created nor modified by the teacher. Maybe what you are thinking about are free atomic learning resources for the teacher to reuse, modify, mix, etc. This is not new, it's the way I worked some ten years ago (I'm retired now). The resources exist; they have been written in flash, java, javascript, smalltalk, html5... time after time. But I'll tell you this is difficult to generalize because it's much more work for the teacher to find, assess, adapt, etc. and because the students have the idea that computers and smartphones are tools for communicating and for playing, but not for learning (you were right: the learning machine is a myth because the internet BigTech has created wants consumers, not learners); I found a lot of resistance after the inicial surprise. And we need research to prove that studying a lesson on a screen yields the same as studying it on paper.
 
-Anyway I myself can't find an argument for interactive atomic learning resources independent from a constructivist perspective.
+Anyway I myself can't find an argument for digital interactive atomic learning resources independent from a constructivist perspective.
 
-**--HF**:
+**---HF**:
 
 # Software
 
