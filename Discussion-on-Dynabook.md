@@ -175,7 +175,7 @@ Technically all these views are Morph instances representing the underneath mode
 
 **---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
 
-**---HF**: 
+**---HF**: Answer the following questions and you will find out. As the name suggest, these simulations are interactive and related to science, so the convey some sort of dynamic knowledge representation. Now, can those simulations be described by simple user scripts, that a teacher can learn from to edit, to modify and to reuse differently. If yes there are dynamic knowledge models, if not there are dynamic knowledge application or representation, that may be the user can parametrize but it will not make a model.
 
 **---JR**: Then an easy question for you to answer: why the **Cuis environment**? I know you fell in love with SmallTalk many years ago, but explain why not you as a developer but the end user should prefer the developers use Cuis over javascript plus html5 plus css.
 
