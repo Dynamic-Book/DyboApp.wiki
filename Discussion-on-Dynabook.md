@@ -173,6 +173,14 @@ The older proposals, as you wrote it, failed because it was not teacher-centered
 A More elaborated example of a dynamic knowledge model is a DrGeo sketch, designed with a script for example, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The knowledge model itself relies on an interactive geometry engine.
 Technically all these views are Morph instances representing the underneath model. The Morphs offer a common way to interact with and be integrated in the handwritten document.
 
+**---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
+
+**---HF**: 
+
+**---JR**: Then an easy question for you to answer: why the **Cuis environment**? I know you fell in love with SmallTalk many years ago, but explain why not you as a developer but the end user should prefer the developers use Cuis over javascript plus html5 plus css.
+
+**---HF**: 
+
 **---JR**: Is your project multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
 
 **---HF**: Do we really care?
@@ -227,6 +235,8 @@ project.
 
 **---HF**: This problem of lobbying is not something an individual can conduct or organize alone. I have no clue to give you, OFSET was created with this idea and failed. Nevertheless, if you stick to the consideration that advocating education institutions to support FLOSS is overwhelming, you end doing nothing. But it is true that at some time, an organization or foundation supporting the Dynabook project will be needed.
 
+**---JR**: It's obvious that if we continue discussing these topics after more than twenty years we believe that something must be done, the danger is voluntarism. We can't do the same things again and again and expect a different result. We need a a critical analysis of the history of FOSS in education. Your project is the result of your analysis and my task in this discussion was simply to clarify the ideas and make visible the points we take for granted but maybe are not known by the possible readers.
+
 **---JR**: Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
 **---HF**: TBD locally.
@@ -242,6 +252,18 @@ project.
 **---JR**: What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
 **---HF**: TBD locally.
+
+**---JR:** It's been a very interesting discussion, and you have made some very clear statements:
+
+> If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook
+>
+> Digital textbooks will be on the Dynabook. If not possible, don't use the Dynabook.
+>
+> The older proposals (...) failed because it was not teacher-centered but learner-centered with a lot of dazing romance. You want a system to be centered around its main prescriptor, the teacher. 
+
+Do you stick to them? No nuances?
+
+**---HF**:
 
 ______________________________________________________________________
 
