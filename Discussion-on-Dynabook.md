@@ -170,7 +170,7 @@ The older proposals, as you wrote it, failed because it was not teacher-centered
 
 **---HF**: It is a model representing a media of some knowledge you can interact with. Two basic examples of dynamic knowledge models are a digital image in very high resolution and a digital sound track. The images are numerous in a paper textbook, however, contrary to digital image, you can't zoom-in to discover additional details.
 
-A more elaborated example of a dynamic-knowledge-model, illustrating more precisely its model dimension, is a DrGeo sketch, designed with a script, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The model itself is an interactive geometry engine the user can script with a dedicated DSL -- Domain Specific Language -- to represent dynamic knowledge the end user can interact with. The model dimension in a given dynamic-knowedge-model domain is what make it versatile, with one you can design a lot of different interactive contents. 
+A more elaborated example of a dynamic-knowledge-model, illustrating more precisely its model dimension, is a DrGeo sketch, designed with a script, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The model itself is an interactive geometry engine the user can script with a dedicated DSL -- Domain Specific Language -- to represent dynamic knowledge the end user can interact with. The model dimension in a given dynamic-knowedge-model domain is what make it versatile, with one you can design a lot of different interactive contents. It relies on the facilities provided by Oriented Object Programming, as explain by [Adele Goldberg](https://youtu.be/IGNiH85PLVg?si=HpbUQNGj1SU6rfwj&t=860).
 Technically all these views are Morph instances representing the underneath model. The Morphs offer a common way to interact with and be integrated in the handwritten document.
 
 **---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
@@ -272,6 +272,7 @@ Do you stick to them? No nuances?
 ______________________________________________________________________
 
 # Some links
+[Oral History of Adele Goldberg](https://youtu.be/IGNiH85PLVg?si=HpbUQNGj1SU6rfwj)
 
 [An Interview with Computing Pioneer Alan Kay](https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/)
 
