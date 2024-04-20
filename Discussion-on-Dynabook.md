@@ -267,7 +267,7 @@ Suppose a school has decided to try the Dynabook project. Who installs and confi
 
 Do you stick to them? No nuances?
 
-**---HF**:
+**---HF**: Handwriting, access to digital text books and be teacher centered are core features to Dynabook. If one of these features is missing, it will be a failure. At this stage of the prototyping (20/4/2024), I don't see the rational to discard one of them.
 
 ______________________________________________________________________
 
