@@ -173,7 +173,15 @@ The older proposals, as you wrote it, failed because it was not teacher-centered
 A more elaborated example of a dynamic-knowledge-model, illustrating more precisely its model dimension, is a DrGeo sketch, designed with a script, the user will insert it in her document, along handwritten notes. The user could then interact with the sketch, dragging objects to observe what is happening and discovering behavior to engage in new learning. The model itself is an interactive geometry engine the user can script with a dedicated [DSL](https://rmod-files.lille.inria.fr/Team/Presentations/2010-DSL-Choose-Ducasse.pdf) --- ***Domain Specific Language*** --- to represent dynamic knowledge the end user can interact with. The model dimension in a given dynamic-knowedge-model domain is what makes it versatile, with one you can design a lot of different interactive contents. It relies on the facilities provided by Oriented Object Programming, as explain by [Adele Goldberg](https://youtu.be/IGNiH85PLVg?si=HpbUQNGj1SU6rfwj&t=860).
 Technically all these views are Morph instances representing the underneath model. The Morphs offer a common way to interact with and be integrated in the handwritten document.
 
-**---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
+**---JR**: I have to admit that I haven't understood Ducasse's DSL presentation. As for Goldberg's interview ---[text transcript](https://archive.computerhistory.org/resources/access/text/2013/05/102701984-05-01-acc.pdf) available---, the main point seems to be
+
+> So the lovely part that has proven true for professional
+> programmers as well as kids is when you start with something, an object that does something, and then
+> you put many objects like those together and have them interact, and then you extend and make them
+> behave a little differently, you can take a very incremental approach to learning how to control a computer
+> system
+
+but I would need more explanations to understand your point (you seem to defend that SmallTalk is a better technical solution, that provides direct access to the objects underneath, but I don't see how to present these points as convincing arguments to teachers in search of easily usable resources). Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
 
 **---HF**: Answer the following questions and you will find out. As the name suggests, these simulations are interactive and related to science, so they convey some sort of dynamic knowledge representation. Now, can those simulations be described by simple user scripts, that a teacher can learn from to edit, to modify and to reuse differently? If yes there are dynamic knowledge models, if not they are dynamic knowledge application or representation, that maybe the user can parametrize but it will not make a model.
 
