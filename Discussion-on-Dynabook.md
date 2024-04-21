@@ -27,6 +27,8 @@ And writing on paper might have different affordances from writing on a screen. 
 
 **---HF:** Late primary school and secondary I and II. The good news is Dynabook wants to offer all: handwriting and drawing through its paper object and typing with its virtual keyboard when appropriate.
 
+## Alan Kay's Dynabook
+
 **---JR**: Are you thinking of a device similar to Kay's idea? That's what I imagine from reading you.
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
@@ -58,6 +60,8 @@ it is worth reading it.
 **---JR**: I'm not convinced by the idea that the teacher will use "*what is there*", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
 
 **---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. Oh yes, may be they would like to continue enjoying the hand writing experience.
+
+## One Laptop Per Child (OLPC)
 
 **---JR**: Is this a continuation of the **OLPC** 2005 idea? What is different now?
 
@@ -104,6 +108,8 @@ is for both teacher and learner.
 
 I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometimes only the software is specialized. I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device. The Dynabook's aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be formatted [jr: designed?] both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing how teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how the documents, the tasks and the assignments are organized in the Dynabook but those are the reality both teachers and learners have to deal with, several times a day. Dynabook wants to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
 
+## The Cash Register metaphor
+
 **---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
 
 **---HF**: I didn't write the Dynabook will do only one task. I described the main tool of the Dynabook, the Dynabook app, whose objective is to replace the paper notebook, school textbook, binder, etc. as used today in the classroom. I see no reason a learner could not use Wims with the Dynabook at home for training. 
@@ -119,6 +125,8 @@ In the second place we don't think we have the capacity to design hardware from 
 **---HF**: As a teacher I can experience the reality of my classes, so my assertions on Dynabook prerequisites are more based on facts than intuitions, although there is some part of intuition on how you want the design realized in the Dynabook. But you are absolutely right that it is best to observe among different teacher practices. Hopefully, in a close future I will have opportunities to observe the reality of the classes with other teachers
 
 Designing the hardware from scratch is the most difficult indeed, but it is not because something is hard that it should not be attempted. Nevertheless, it may not be necessary at first to design hardware from scratch given the existing options of embedded hardware based on ARM and Risc V cpu.
+
+## Reading & Writing
 
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
@@ -147,6 +155,8 @@ Therefore, the digital paper document is to be an important part of the Dynabook
 **---HF**: DrGeo exists as a standalone application of its own. In the Dynabook device, I envision it will continue to exist as a standalone application of its own, but also as an integrated part to the Dynabook application, through sketches designed by Smalltalk code. DrGeo is also my laboratory to explore new ideas as the Smalltalk Sketch and associated GUI design. A DrGeo sketch designed with Smalltalk code is an example of a dynamic knowledge model related to geometry. DrGeo is really my test bed to see how you will want the tooling be arranged to let teachers design dynamic knowledge models: How will the code editor be arranged? What contextual help? Do we want it in local language? So far, there are several domains I am not satisfied with like the debugging experience of Smalltalk Sketch and how the integrated documentation is designed.
 
 DrGeo is quite a complex application because you have both the dynamic knowledge model (in the field of euclidean geometry) and the whole GUI to build the sketch with mouse and clic operations. However, it is possible to build a much simpler application with only its dynamic knowledge model and its public Smalltalk interface to script it. This makes the whole application smaller. Most dynamic knowledge models taught in school should be developed like that.
+
+## Dynamic Knowledge Model
 
 **---JR**: Reading your docs
 
@@ -194,6 +204,8 @@ I don't understand your questions regarding existing free resources, your tone s
 
 **---HF**: First, I don't fall in love with programming languages, I use the right tool to achieve what I want to do. Smalltalk let me handle the complexity far more easier that C++, the previous language DrGeo was coded with. You can search the literature why. The user has no preference regarding the developer environment as long as he does not need to operate directly on the engine, in the contrary Smalltalk is more developer friendly.
 
+## Device & Operating System
+
 **---JR**: Is your project multiplatform? Does in run on Windows, Linux, Android, containers, usb drive...?
 
 **---HF**: Do we really care?
@@ -237,19 +249,9 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---HF**: Deployment is very contextual to how an education system is organized, if there are local human resources in the schools or if it's spread in a geographic area. But maybe you can elaborate on the idea?
 
-**---JR**: Who would pay for the development?
+# Deployment
 
-**---HF**: TBD. Ideally all public institutions, through subscriptions,
-donations, delegations or what suites their own constraints. Should be
-flexible so all can participate to such a free software and hardware
-project.
-
-**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what could be done now?
-
-**---HF**: This problem of lobbying is not something an individual can conduct or organize alone. I have no clue to give you, OFSET was created with this idea and failed. Nevertheless, if you stick to the consideration that advocating education institutions to support FLOSS is overwhelming, you end doing nothing. But it is true that at some time, an organization or foundation supporting the Dynabook project will be needed.
-
-**---JR**: It's obvious that if we continue discussing these topics after more than twenty years we believe that something must be done, the danger is voluntarism. We can't do the same things again and again and expect a different result. We need a a critical analysis of the history of FOSS in education. Your project is the result of your analysis and my task in this discussion was simply to clarify the ideas and make visible the points we take for granted but maybe are not known by the possible readers.
-
+**---JR**:
 Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
 **---HF**: TBD locally.
@@ -265,6 +267,22 @@ Suppose a school has decided to try the Dynabook project. Who installs and confi
 **---JR**: What training do the teachers need to work with it? (use, develop tasks...) Who provides it?
 
 **---HF**: TBD locally.
+
+
+# Volunteer & Financing
+
+**---JR**: Who would pay for the development?
+
+**---HF**: TBD. Ideally all public institutions, through subscriptions,
+donations, delegations or what suites their own constraints. Should be
+flexible so all can participate to such a free software and hardware
+project.
+
+**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what could be done now?
+
+**---HF**: This problem of lobbying is not something an individual can conduct or organize alone. I have no clue to give you, OFSET was created with this idea and failed. Nevertheless, if you stick to the consideration that advocating education institutions to support FLOSS is overwhelming, you end doing nothing. But it is true that at some time, an organization or foundation supporting the Dynabook project will be needed.
+
+**---JR**: It's obvious that if we continue discussing these topics after more than twenty years we believe that something must be done, the danger is voluntarism. We can't do the same things again and again and expect a different result. We need a a critical analysis of the history of FOSS in education. Your project is the result of your analysis and my task in this discussion was simply to clarify the ideas and make visible the points we take for granted but maybe are not known by the possible readers.
 
 **---JR:** It's been a very interesting discussion, and you have made some very clear statements:
 
