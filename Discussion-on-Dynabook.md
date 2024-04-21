@@ -191,11 +191,13 @@ Technically all these views are Morph instances representing the underneath mode
 > behave a little differently, you can take a very incremental approach to learning how to control a computer
 > system
 
-but I would need more explanations to understand your point (you seem to defend that Smalltalk is a better technical solution, that provides direct access to the objects underneath, but I don't see how to present these points as convincing arguments to teachers in search of easily usable resources). 
+but I would need more explanations to understand your point. You seem to defend that Smalltalk is a better technical solution, that provides direct access to the objects underneath, but I don't see how to present these points as convincing arguments to teachers in search of easily usable resources. 
 
 **---HF**: These are technical aspects on how those resources (script of dynamic knowledge model) will be produced. [I explained earlier](#one-laptop-per-child-olpc) that most teachers will rely on existing collections of scripts to insert dynamic contents in their documents. Nevertheless, the few willing to go further in designing dynamic content will be able to do it directly from the Dynabook, with a dedicated editor. The picture below shows at the left the script edited with a DSL on Euclidean geometry, the view at the right is the resulting dynamic content illustrating a property on geometry. Most teacher will only deal with content as presented in the right view.
 
 [[/images/Script-DynamicKnowledge.png|Editor of script on geometric Dynamic Knowledge Model]]
+
+Regarding the choice of Smalltalk to both develop and script Dynamic knowledge model, this programming language and environment was designed with kids in mind. It offers both an extremely coherent language and a live environment to experiment ideas and code. Cuis-Smalltalk is a modern incarnation focusing on simplicity and elegance.
 
 **---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
 
