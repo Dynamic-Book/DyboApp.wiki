@@ -191,7 +191,13 @@ Technically all these views are Morph instances representing the underneath mode
 > behave a little differently, you can take a very incremental approach to learning how to control a computer
 > system
 
-but I would need more explanations to understand your point (you seem to defend that SmallTalk is a better technical solution, that provides direct access to the objects underneath, but I don't see how to present these points as convincing arguments to teachers in search of easily usable resources). Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
+but I would need more explanations to understand your point (you seem to defend that Smalltalk is a better technical solution, that provides direct access to the objects underneath, but I don't see how to present these points as convincing arguments to teachers in search of easily usable resources). 
+
+**---HF**: These are technical aspects on how those resources (script of dynamic knowledge model) will be produced. [[I explained earlier]](#One Laptop Per Child (OLPC)) that most teachers will rely on existing collections of scripts to insert dynamic contents in their documents. Nevertheless, the few willing to go further in designing dynamic content will be able to do directly from the Dynabook, with a dedicated editor whose a simplified view is shown below:
+
+![Editor of script on geometric Dynamic Knowledge Model][resources/doc/DynabookApp/images/Script-DynamicKnowledge.png]
+
+**---JR**: Let me try to understand. Are [PhET simulations](https://phet.colorado.edu/) dynamic knowledge models?
 
 **---HF**: Answer the following questions and you will find out. As the name suggests, these simulations are interactive and related to science, so they convey some sort of dynamic knowledge representation. Now, can those simulations be described by simple user scripts, that a teacher can learn from to edit, to modify and to reuse differently? If yes there are dynamic knowledge models, if not they are dynamic knowledge application or representation, that maybe the user can parametrize but it will not make a model.
 
