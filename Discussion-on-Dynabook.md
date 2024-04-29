@@ -108,7 +108,17 @@ The Dynabook's aim is to be the cash register of education. In that sense, I wan
 
 **---JR**: So, your proposal is not an updated OLPC Dynabook, that's clear now. Can you speak about the RISC V architecture you mentioned? Is it powerful enough? Have you tried it?
 
-**---HF**:
+**---HF**: I mentioned RISC V because this is to my understanding the closest architecture to free software. Nevertheless, the [OpenSmalltalk VM](https://opensmalltalk.org/) is not yet optimized for this architecture, Arm architecture is. But it does not really matter, we will iterate with prototype using existing nano computer as Raspberry PI 5.
+
+Beyond the nano computer is the case. Does it need to be super light? I don't think so. A 4 kg weight could be acceptable as it will replace most things in the backpack. Could then the case be integrated to the back pack?
+
+As we have no choice but to enter a sustained world, should not the case be made of wood? Which wood is resistant enough? For the same reason, it should be assembled locally, to make it even easier to fix when broken.
+
+What about the battery? We certainly does not want a battery pack hard to repair but instead a set of individual cylindrical battery cell which can be replaced individually when damaged.
+
+The autonomy of the Dynabook should be to the minimum half of a school day but 8h of autonomy will be optimal. This raise the question of the display, dual, it will be an ogre on the energy. Will e-ink be an option, or dual bw/color screen as in the OLPC for lower power consumption?
+
+
 
 ## The Cash Register metaphor
 
@@ -130,7 +140,7 @@ In the second place, if we don't want to start with intuitions but facts about t
 
 Designing the hardware from scratch is difficult indeed, but it is not because something is hard that it should not be attempted. Nevertheless, it may not be necessary at first to design hardware from scratch given the existing options of embedded hardware based on ARM and Risc V CPUs.
 
-## Reading & the Textbooks
+## Reading & Textbooks
 
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
@@ -324,9 +334,11 @@ Do you stick to them? No nuances?
 
 **---HF**: Handwriting, access to digital text books and be teacher centered are core features to Dynabook. If one of these features is missing, it will be a failure. At this stage of the prototyping (20/4/2024), I don't see the rational to discard one of them.
 
-**---JR**: My view: handwriting is an important plus, free modifiable resources is a must (GNU, CC), and the *teacher* point (I don't like the expression) is a paedagogical issue: the process is teaching/learning in a formal context, the school. Nothing especially new so far, but good to remind. What is original is the emphasis on free hardware and on the idea of the teachers and maybe the students going deep into how the educational resource was built. The common attitude of a teacher before a free resource is  'is this resource useful for my lesson plan?', 'how can I use it?', 'do I have to modify it and is it easy to do that?'. There are thousands of free resources, only some are knowledge models, OK, but what is your experience with your colleagues, are they ready to take the dive beyond reuse? And are teachers expected to go beyond reuse? I don't know if this makes the Dynabook a very niche project.
+**---JR**: My view: handwriting is an important plus, free modifiable resources is a must (GNU, CC), and the *teacher* point of view (is it better?) is a pedagogical issue: the process is teaching/learning in a formal context, the school. Nothing especially new so far, but good to remind. What is original is the emphasis on free hardware and on the idea of the teachers and maybe the students going deep into how the educational resource was built. The common attitude of a teacher before a free resource is  'is this resource useful for my lesson plan?', 'how can I use it?', 'do I have to modify it and is it easy to do that?'. There are thousands of free resources, only some are knowledge models, OK, but what is your experience with your colleagues, are they ready to take the dive beyond reuse? And are teachers expected to go beyond reuse? I don't know if this makes the Dynabook a very niche project.
 
-**---HF**:
+**---HF**: It will be a niche project if Dynabook was only about dynamic knowledge model. Based on my experience with young students scripting Dr.Geo dynamic knowledge model, for teacher editing and testing an existing text script will be as easy as editing a libreoffice document, may be even easier. More broadly, your questions echo to the computer literacy in our modern IT society, and the Dynabook try to address it in its fundamental conception by easing the access to computing.
+
+One question you have not asked is who will develop the dynamic knowledge model which is fundamentally much more difficult than scripting a dynamic knowledge model.
 
 ______________________________________________________________________
 
