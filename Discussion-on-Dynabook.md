@@ -106,6 +106,10 @@ I take a different approach by first looking at the existing reality in educatio
 
 The Dynabook's aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be designed both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing the way teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how the documents, the tasks and the assignments are organized in the Dynabook but those are the reality both teachers and learners have to deal with, several times a day. Dynabook wants to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
 
+**---JR**: So, your proposal is not an updated OLPC Dynabook, that's clear now. Can you speak about the RISC V architecture you mentioned? Is it powerful enough? Have you tried it?
+
+**---HF**:
+
 ## The Cash Register metaphor
 
 **---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash register machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task specialized device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school or would additional more generic ones be necessary? Would it respond to all the needs of the students and the teachers of would they also have to take to school their computers or their smartphones?
