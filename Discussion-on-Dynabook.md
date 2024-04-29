@@ -1,4 +1,4 @@
-*A draft of a discussion about the Dynabook with the aim of clarifying Hilaire's ideas. April 2024*
+*A discussion about the Dynabook with the aim of clarifying Hilaire's ideas. April 2024*
 
 # Hardware
 
@@ -8,22 +8,22 @@
 possible to free software. Nevertheless software should be portable to
 any hardware platform GNU/Linux can operate on.
 
-You will want the Dynabook hardware be assembled locally, to integrate
+You will want the Dynabook hardware to be assembled locally, to integrate
 it the local economy.
 
-**---JR**: Can you give more information about the idea of using RISC V hardware? I can sympathise with the idea of free hardware but using uncommon hardware without support of the main distros and operating systems would make the initial situation much harder for everybody. Besides, the experience with (perceived as) substandard-quality hardware was one of the problems with OLPC and the Spanish initiatives. We would have to analyze the reasons why former experiences failed before starting a new one.
+**---JR**: Can you give more information about the idea of using RISC V hardware? I can sympathise with the idea of free hardware but using uncommon hardware without mature support of the main distros and operating systems would make the initial situation much harder for everybody. Besides, the experience with (perceived as) substandard-quality hardware was one of the problems with OLPC and the Spanish initiatives. We would have to analyze the reasons why former experiences failed before starting a new one.
 
-**---HF**: No reason to stick to RISC V then. Dynanook app will be tested with existing devices in the school, that's what I want to experiment in my school anyway.
+**---HF**: No reason to stick to RISC V then. The Dynanook app will be tested with the existing devices in the school, that's what I want to experiment in my school anyway.
 
-**---JR**: In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
+**---JR**: OK, that for the general architecture. In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
 
-**---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
+**---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and the learner should use a paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
 
-**---JR**: Well, the search is inconclusive [Which modality results in superior recall for students: Handwriting, typing, or drawing?](https://jowr.org/index.php/jowr/article/view/963):
+**---JR**: Well, I would say that the research is inconclusive [Which modality results in superior recall for students: Handwriting, typing, or drawing?](https://jowr.org/index.php/jowr/article/view/963):
 
 > Overall, the evidence did not suggest that the mechanisms involved in handwriting led to better free recall than those involved in typing.
 
-And writing on paper might have different affordances from writing on a screen. Therefore a prudential gradual introduction of reading and writing on digital devices, taking into account the age of the students, would be my present position. What age are the students supposed to be?
+And writing on paper might have different affordances from writing (not typing) on a screen. Therefore a prudential gradual introduction of reading and writing on digital devices, taking into account the age of the students, would be my present position. What age are the students supposed to be?
 
 **---HF:** Late primary school and secondary I and II. The good news is Dynabook wants to offer all: handwriting and drawing through its paper object and typing with its virtual keyboard when appropriate.
 
@@ -33,7 +33,7 @@ And writing on paper might have different affordances from writing on a screen. 
 
 ![kays_dynabook](https://github.com/hilaire/dynabook/assets/3305693/b26956b1-26c2-4552-aa3f-1b95cf86bcda)
 
-**---HF**: Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbook and notebook, very often done simultaneously. In any electronic device pretending to be useful for education, this consideration should be taken seriously and central to the user experience.
+**---HF**: Not at all like the sketch of the Dynabook by Alan Kay. The two main assets of the learner are reading and writing from textbooks and notebooks, very often done simultaneously. In any electronic device pretending to be useful for education, this consideration should be taken seriously and central to the user experience.
 
 Therefore, it is more a metaphor of paper notebook & textbook, [with two surfaces](https://github.com/hilaire/dynabook/tree/main/resources/doc/DynabookApp#concept) where the user can read and write simultaneously. It is subject to discussion to have two surfaces or just one surface split in two for simultaneous reading and writing. 
 
