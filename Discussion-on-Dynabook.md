@@ -126,7 +126,7 @@ In the second place, if we don't want to start with intuitions but facts about t
 
 Designing the hardware from scratch is difficult indeed, but it is not because something is hard that it should not be attempted. Nevertheless, it may not be necessary at first to design hardware from scratch given the existing options of embedded hardware based on ARM and Risc V CPUs.
 
-## Reading & Writing
+## Reading & the Textbooks
 
 **---JR**: About the **reading** skill. Above you have written
 > Dynabook intends to replace all these paper materials, notebooks and textbooks
@@ -155,7 +155,7 @@ Therefore, the digital paper document is to be an important part of the Dynabook
 
 Regarding the consumer behavior of the students, as professionals of the domain, it is our duty to expose them to meaningful and educative use cases of the computer and network. Wims is an excellent example.
 
-**---JR**: It's obvious we agree, we are speaking of free dynamic modifiable resources, it's your usage of *pdf's* and *textbooks* that was ambiguous, I think the point is clear now. 
+**---JR**: It's obvious we agree, we are speaking of free dynamic modifiable resources. It was your usage of *pdf's* and *textbooks* that was ambiguous, I think the point is clear now. 
 
 # Software
 
@@ -216,7 +216,7 @@ Regarding the choice of Smalltalk to both develop and script Dynamic knowledge m
 
 **---HF**: Answer the following questions and you will find out. As the name suggests, these simulations are interactive and related to science, so they convey some sort of dynamic knowledge representation. Now, can those simulations be described by simple user scripts, that a teacher can learn from to edit, to modify and to reuse differently? If yes there are dynamic knowledge models, if not they are dynamic knowledge application or representation, that maybe the user can parametrize but it will not make a model.
 
-**---JR**: We are speaking of free resources, so we have their source and the rights to use and modify them. Doesn't the answer to your question depend of the familiarity of the user with the programming language or scripts, or on the existence of high level tools to create and modify the simulations? If we took this statistic point of view, would the fact that more teachers use python or javascript than smalltalk prove anything? And as a second point, do we really expect the teachers to create the resources? Isn't it enough to reuse, mix, adapt,assess... free available educational resources? Are the ones available so bad, so insufficient? And the educational institutions and volunteers have been creating resources for more than twenty years? Are they useless and have always been so?
+**---JR**: We are speaking of free resources, so we already have their source and the rights to use and modify them. Doesn't the answer to your question depend of the familiarity of the user with the programming language or scripts, or on the existence of high level tools to create and modify the simulations? If we took this statistic point of view, would the fact that more teachers use python or javascript than smalltalk prove anything? And as a second point, do we really expect the teachers to create the resources? Isn't it enough to reuse, mix, adapt,assess... free available educational resources? Are the ones available so bad, so insufficient? And the educational institutions and volunteers have been creating resources for more than twenty years? Are they useless and have always been so?
 
 **---HF**: So we will not know if PhET instances are models or just user applications... In dynamic knowledge model, the meaning of model must be understood clearly. A *Model* is an object or group of objects created and manipulated through a set of programming instructions in the context of a dedicated *DSL*, in a live environment the experience is even easier.
 
@@ -228,7 +228,7 @@ I don't understand your questions regarding existing free resources, your tone s
 
 **---JR**: Then an easy question for you to answer: why the **Cuis environment**? I know you fell in love with Smalltalk many years ago, but explain why not you as a developer but the end user should prefer the developers use Cuis over javascript plus html5 plus css.
 
-**---HF**: First, I don't fall in love with programming languages, I use the right tool to achieve what I want to do. Smalltalk let me handle the complexity far more easier that C++, the previous language DrGeo was coded with. You can search the literature why. The user has no preference regarding the developer environment as long as he does not need to operate directly on the engine, in the contrary Smalltalk is more developer friendly.
+**---HF**: First, I don't fall in love with programming languages, I use the right tool to achieve what I want to do. Smalltalk lets me handle the complexity far more easier that C++, the previous language DrGeo was coded with. You can search the literature why. The user has no preference regarding the developer environment as long as he does not need to operate directly on the engine, on the contrary Smalltalk is more developer friendly.
 
 ## Device & Operating System
 
@@ -267,6 +267,8 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---HF**: LMS would be used as back up, so maybe you want to use a very basic one. Most of the document exchange between educators and learners will be done in the classroom, on local wlan by direct dynabook to dynabook link.
 
+# Deployment
+
 **---JR**: Now some practical considerations. Who would install the Operating System in the device?
 
 **---HF**: TBD. Depends on deployment policy I guess.
@@ -275,10 +277,7 @@ Window manager to access the Dynabook app and other provided with the machine.
 
 **---HF**: Deployment is very contextual to how an education system is organized, if there are local human resources in the schools or if it's spread in a geographic area. But maybe you can elaborate on the idea?
 
-# Deployment
-
-**---JR**:
-Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
+**---JR**: Suppose a school has decided to try the Dynabook project. Who installs and configures the app? Is the process automatic or the person needs to follow a tutorial?
 
 **---HF**: TBD locally.
 
@@ -294,8 +293,7 @@ Suppose a school has decided to try the Dynabook project. Who installs and confi
 
 **---HF**: TBD locally.
 
-
-# Volunteer & Financing
+# Volunteers & Financing
 
 **---JR**: Who would pay for the development?
 
@@ -304,13 +302,13 @@ donations, delegations or what suites their own constraints. Should be
 flexible so all can participate to such a free software and hardware
 project.
 
-**---JR**: And now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what could be done now?
+**---JR**: Now we come to the core problem of how we can convince educational institutions to support FOSS. FOSS has never had a marketing department, and the pressure of BigTech is overwhelming in our schools. What new arguments would convince a ministery, local authorities or the staff of a school that haven't convinced them during the last twenty years? What did we do wrong in FOSS advocacy in education and what could be done now?
 
 **---HF**: This problem of lobbying is not something an individual can conduct or organize alone. I have no clue to give you, OFSET was created with this idea and failed. Nevertheless, if you stick to the consideration that advocating education institutions to support FLOSS is overwhelming, you end doing nothing. But it is true that at some time, an organization or foundation supporting the Dynabook project will be needed.
 
 **---JR**: It's obvious that if we continue discussing these topics after more than twenty years we believe that something must be done, the danger is voluntarism. We can't do the same things again and again and expect a different result. We need a a critical analysis of the history of FOSS in education. Your project is the result of your analysis and my task in this discussion was simply to clarify the ideas and make visible the points we take for granted but maybe are not known by the possible readers.
 
-**---JR:** It's been a very interesting discussion, and you have made some very clear statements:
+It's been a very interesting discussion, and you have made some very clear statements:
 
 > If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and learner should use paper notebook
 >
@@ -321,6 +319,10 @@ project.
 Do you stick to them? No nuances?
 
 **---HF**: Handwriting, access to digital text books and be teacher centered are core features to Dynabook. If one of these features is missing, it will be a failure. At this stage of the prototyping (20/4/2024), I don't see the rational to discard one of them.
+
+**---JR**: My view: handwriting is an important plus, free modifiable resources is a must (GNU, CC), and the *teacher* point (I don't like the expression) is a paedagogical issue: the process is teaching/learning in a formal context, the school. Nothing especially new so far, but good to remind. What is original is the emphasis on free hardware and on the idea of the teachers and maybe the students going deep into how the educational resource was built. The common attitude of a teacher before a free resource is  'is this resource useful for my lesson plan?', 'how can I use it?', 'do I have to modify it and is it easy to do that?'. There are thousands of free resources, only some are knowledge models, OK, but what is your experience with your colleagues, are they ready to take the dive beyond reuse? And are teachers expected to go beyond reuse? I don't know if this makes the Dynabook a very niche project.
+
+**---HF**:
 
 ______________________________________________________________________
 
