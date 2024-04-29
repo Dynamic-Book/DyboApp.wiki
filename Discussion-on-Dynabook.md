@@ -15,7 +15,7 @@ it the local economy.
 
 **---HF**: No reason to stick to RISC V then. The Dynanook app will be tested with the existing devices in the school, that's what I want to experiment in my school anyway.
 
-**---JR**: OK, that for the general architecture. In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
+**---JR**: OK, then for the general architecture. In the [video of the presentation in Buenos Aires](https://www.youtube.com/watch?v=DBjJrAZSEHs) you mention that **a pen** is essential. Is that a pedagogical point? Can you develop that?
 
 **---HF**: The pen is not only essential but central. If you can't operate fluently with an electronic pen and hand writing, the project is to be abandoned and the learner should use a paper notebook. [Some reading on the importance of writing](https://www.courrierinternational.com/article/education-apres-avoir-mise-sur-le-numerique-a-l-ecole-les-pays-scandinaves-font-machine-arriere)
 
@@ -44,22 +44,22 @@ Therefore, it is more a metaphor of paper notebook & textbook, [with two surface
 **---JR**: What if the student or the teacher chooses to use their own device?
 
 **---HF**: The dynabook app will be portable but no hardware+software will match
-the expectation of the Dynabook. So unlikely. I don't bring my laptop
+the expectation of the Dynabook. So it's unlikely. I don't bring my laptop
 in my classrooms, I use what is there. No reason to be different.
 
 Nevertheless, as the Dynabook app is portable, the teacher could use it at
 home, in their own device if it feels more appropriate, for example to
 create a new dynamic knowledge model or to script existing one.
 
-You know, as a free software user, that existing devices are also
+You know, as a free software user, that the current devices are also
 restraining the freedom of the user. Alan Kay wrote a note about that,
 it is worth reading it.
 
 [An Interview with Computing Pioneer Alan Kay, April 02, 2013](https://techland.time.com/2013/04/02/an-interview-with-computing-pioneer-alan-kay/)
 
-**---JR**: I'm not convinced by the idea that the teacher will use "*what is there*", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a policy must be created, be it that the app works everywhere or that it's compulsory to use the classroom device.
+**---JR**: I'm not convinced by the idea that the teacher will use "*what is there*", I'm familiar with teachers unplugging screens, keyboards from Linux desktops... and plugging them to their laptops because they wanted to use their Windows or Mac... So a school policy must be created, be it that the app works on all operating systems and devices or that it's compulsory to use the classroom device.
 
-**---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. However the idea is the teacher should fell more comfortable to use her own Dynabook.
+**---HF**: In my school, in the teacher room, about 5/50 teachers use their own laptop. In the classroom, may be 2/50 use their own device. Some administrative duties are more easily done with the computer, not to mention the access to the teacher documents in the LAN. Nevertheless, I don't see any reason those teachers would not be able to continue so. However the idea is that the teacher should feel more comfortable to use her own Dynabook.
 
 ## One Laptop Per Child (OLPC)
 
@@ -67,22 +67,22 @@ it is worth reading it.
 
 **---HF**: No, it is not a continuation of OLPC. OLPC was intended for developing countries, something I don't feel at ease with. It felt like one community of people imposing a view of their own about how education should be conducted, discarding all the cultural heritage of those countries. If you consider the cultural heritage of South-America, it is as old as the Greek or Persian civilisations.
 
-Dynabook is for **developed countries** which have different problematic
+Dynabook is for **developed countries** which have different circumstances
 than developing ones. Take a look at the first paragraph at
 [An ordinary back-to-school season](https://github.com/hilaire/dynabook/blob/main/resources/doc/An%20ordinary%20back-to-school%20season.md).
 
 Therefore, Dynabook intends to replace all these paper materials, notebooks
 and textbooks, with a vehicle to represent knowledge in dynamic forms.
 
-The device will operate differently than OLPC. At first, it will not try to mimic a mini-laptop, with the same kind of applications (logo, spreadsheet, text writer, etc), although you will have access to these applications. Its core feature, the closest thing you can imagine, is a paper notebook where the user writes in document with an electronic pen and integrates, in this same document, dynamic knowledge models (think a drgeo sketch).
+The device will operate differently than OLPC. At first, it will not try to mimic a mini-laptop, with the same kind of applications (logo, spreadsheet, text writer, etc), although you will have access to these applications. Its core feature, the closest thing you can imagine, is a paper notebook where the user writes in a document with an electronic pen and integrates, in this same document, dynamic knowledge models (think of a drgeo sketch).
 
-It is a tool to represent knowledge --- as done with paper notebook and textbook --- but with dynamic models.
+It is a tool to represent knowledge --- as done with paper notebooks and textbooks --- but with dynamic models.
 
 The core of the pedagogical dimension of the dynabook is to have such
 dynamic knowledge models (think DrGeo) the teacher can rely on and
 integrate to her document. This integration will be materialized
 through a library of existing scripts of those models (think DrGeo
-Smalltak Sketch) or through script of her own, adapted from existing
+Smalltak Sketch) or through scripts of her own, adapted from existing
 ones or newly edited ones (think the DrGeo Smalltalk Sketch Editor).
 
 My intend is to use Cuis-Smalltalk as the main vehicle to do that.
@@ -93,39 +93,38 @@ was designed for). A user not interested in scripting will just use the library
 of existing ones, a curious user will learn from existing scripts and
 create their own.
 
-One big difference with OLPC is it was targetting the learner. Dynabook
+One big difference with OLPC is OLPC it was targetting the learner. Dynabook
 is for both teacher and learner.
 
 **---JR**: The OLPC was both a hardware and a software project, like yours. I can admit that the hardware part was thought for the third world schools and students (and the project continues somehow in Uruguay, not Paraguay, not quite a third world country: 
 [Ceibal](https://es.wikipedia.org/wiki/Ceibal_(Uruguay) 
 ---reading an independent assessment would be great), but the aim of the software aspect was to create a learning environment based on python and smalltalk. Now I think you propose a more reduced environment (no Sugar, no ordinary apps) based on a modern version of smalltalk, and you say it's going to be teacher-centred, which I hope it's an inaccurate way of saying school-centred or teaching/learning-process-centred. Tell me in what I have misunderstood you.
 
-**---HF**: I disagree the OLPC was thought for the third world, my believe is the reality of education in the third world was not considered. The Sugar approach is based on activities, it is a very classic way of using a computer. The main idea --- or more likely ideal --- was that the learner would not need an adult and he will be able to educate himself with the XO. 
+**---HF**: I disagree the OLPC was thought for the third world, my believe is the reality of education in the third world was not considered. The Sugar approach is based on activities, it is a very classic way of using a computer. The main idea --- or more likely ideal --- was that the learners would not need an adult and they would be able to educate themselves with the XO. 
 
-I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometimes only the software is specialized. I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device.
+I take a different approach by first looking at the existing reality in education in developed countries. As an educator experiencing different school systems, I think we can do better in how IT is introduced and/or used in the education system. If you consider the whole economy of a developed country, IT is present everywhere. Very often, specialized computer devices are designed for a specific domain of the economy. The objective is to make the tasks as effective as possible, with both dedicated software and hardware. Sometimes only the software is specialized. I take the example of the cash register to illustrate how specialized for a given task can a specialized computer device be.
 
-The Dynabook's aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be designed both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing how teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how the documents, the tasks and the assignments are organized in the Dynabook but those are the reality both teachers and learners have to deal with, several times a day. Dynabook wants to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
+The Dynabook's aim is to be the cash register of education. In that sense, I want to read the reality in the classroom and think how a dedicated computerized device should be designed both in its hardware and software to make this reality more efficient. I don't believe in revolutionizing the way teaching is done, but to improve it for both the teacher and the learner. For example, you will have some features one may think insignificant as how the documents, the tasks and the assignments are organized in the Dynabook but those are the reality both teachers and learners have to deal with, several times a day. Dynabook wants to be as neutral as possible considering the learning models and it will accommodate to how a teacher wants to organize his teaching activities.
 
 ## The Cash Register metaphor
 
-**---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school? Would it repond to all the needs of the students and the teachers of would they have to take also their computers or their smartphones?
+**---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash register machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task specialized device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school or would additional more generic ones be necessary? Would it respond to all the needs of the students and the teachers of would they also have to take to school their computers or their smartphones?
 
-**---HF**: Nowdays cash register are indeed involved in all the associated tasks to make consumer retails more efficient. So should the Dynabook. This is the exact point of my metaphor.
+**---HF**: Nowadays cash registers are indeed involved in all the associated tasks to make consumer retails more efficient. So should the Dynabook. This is the exact point of my metaphor.
 
 The Dynabook will not do only one task. I described the core tool of the Dynabook, the Dynabook app, whose objective is to replace the paper notebook, school textbook, binder, etc. as used today in the classroom. I see no reason a learner could not use [Wims](wims.univ-cotedazur.fr) or [LibreOffice](libreoffice.org) with the Dynabook.
 
+**---JR**: So obviously I misunderstood you. You write
 
-**---JR**: So I misunderstood you. You write
+> I take the example of the cash register to illustrate how specialized to a given task can a specialized computer device be.
 
-> I take the example of the cash register to illustrate how specialized to a given task can be a specialized computer device.
+So you mean that especially designed hardware and software must be created, after analyzing the "realities" of the classroom. To be realistic, I don't think a project like this has the capacity to design hardware from scratch, it can only choose between the hardware options available which options it prefers, and for its implementation cost and availability will be the decisive criteria. As regards software, we are not going --I guess--- to rewrite the operating system, just maybe adapt a Linux distro, and add the Dynabook app plus possibly some more educational resources.
 
-So you mean that especially designed hardware and software must be created, after analyzing the "realities" of the classroom. Then, if we don't want to start with intuitions but facts, and if we don't want to reproduce bad practices but the best ones (the reality of the classroom can be that the teacher is a bad teacher), we need that analysis before designing anything. Or at least a theory about what this reality is. 
+In the second place, if we don't want to start with intuitions but facts about the "realities" of the classroom but facts, and if we don't want to reproduce bad practices but the best ones (the reality of the classroom can be that the teacher is a bad teacher or teachers used to and dependant on privative software), we need that analysis before designing anything. Or at least a theory about what this reality is. What IT does the teaching/learning process need? We'd soon arrive at the competencies discussion. And to the libre vs. privative one. I don't think we can convince an administration or a schhol without these discussions.
 
-In the second place we don't think we have the capacity to design hardware from scratch, we can only choose between the hardware options available. And as regards software, only the application layer is realistic [hf:I don't understand].
+**---HF**: As a teacher I experience the reality of my classes every day. When you are an expert of a domain, here education, and you are practicing it at a regular pace, you have the best and more meaningful know-how about what is needed and what is not needed. So my assertions on Dynabook prerequisites are more based on facts than intuitions, although there is some part of intuitions on how you want the design realized in the Dynabook. But you are absolutely right that it is best to diversify your observations with different teacher practices. Hopefully, in a close future I will have opportunities to observe the reality of the classes with other teachers.
 
-**---HF**: As a teacher I experience the reality of my classes every day. When you are an expert of a domain, here education, and you are practicing it at a regular pace, you have the best and more meaningful know-how about what is needed and what is not needed. So my assertions on Dynabook prerequisites are more based on facts than intuitions, although there is some part of intuitions on how you want the design realized in the Dynabook. But you are absolutely right that it is best to diversify your observations with different teacher practices. Hopefully, in a close future I will have opportunities to observe the reality of the classes with other teachers
-
-Designing the hardware from scratch is difficult indeed, but it is not because something is hard that it should not be attempted. Nevertheless, it may not be necessary at first to design hardware from scratch given the existing options of embedded hardware based on ARM and Risc V cpu.
+Designing the hardware from scratch is difficult indeed, but it is not because something is hard that it should not be attempted. Nevertheless, it may not be necessary at first to design hardware from scratch given the existing options of embedded hardware based on ARM and Risc V CPUs.
 
 ## Reading & Writing
 
@@ -142,20 +141,21 @@ On the other hand, kids equipped with a Dynabook should continue reading paper b
 
 **---HF**: Yes I know some. The first difficulty is the access to the digital textbook. As one can understand, publishers can not always provide the textbooks on digital form, free to use and to modify on deployed devices. However a few publish textbooks under a free documentation license. Such publishers and professional teacher organizations should be favored and involved. Right now, it is an aspect out of the scope of the present Dynabook project. Although deploying Dynabook will not make sense if the involved educational institutions have not secured the access to digital textbooks. The second difficulty is "are the devices fit to the task" or is it a tool that degrades the experience of using a textbook? Often the experience is largely degraded over a paper textbook. I think we can do better, with both device and software designed for that purpose.
 
-**---JR**: It's an issue to discuss whether textbooks in pdf format are an improvement over paper textbooks. Yes, one reduces weight on the backpack and they can be reproduced infinitely, but the psychological proprieties and affordances of interacting with them are different, and they keep on being closed external resources neither created nor modified by the teacher. Maybe what you are thinking about are free atomic learning resources for the teacher to reuse, modify, mix, etc. This is not new, it's the way I worked some ten years ago (I'm retired now). The resources exist; they have been written in flash, java, javascript, smalltalk, html5... time after time. But I'll tell you this is difficult to generalize because it's much more work for the teacher to find, assess, adapt, etc. and because the students have the idea that computers and smartphones are tools for communicating and for playing, but not for learning (you were right: the learning machine is a myth because the internet BigTech has created wants consumers, not learners); I found a lot of resistance after the inicial surprise. And we need research to prove that studying a lesson on a screen yields the same as studying it on paper.
+**---JR**: It's an issue to discuss whether textbooks in pdf format are an improvement over paper textbooks. Yes, one reduces weight on the backpack and they can be reproduced infinitely, but the psychological proprieties and affordances of interacting with them are different, and they keep on being closed external resources neither created nor modified by the teacher. Maybe what you are thinking about are free atomic learning resources for the teacher to reuse, modify, mix, etc. This is not new, it's the way I worked some ten years ago (I'm retired now). The resources exist; they have been written in flash, java, javascript, smalltalk, html5... time after time. But I'll tell you this is difficult to generalize because it's much more work for the teacher to find, assess, adapt, etc. and because the students have the idea that computers and smartphones are tools for communicating and for playing, but not for learning (you were right: the learning machine is a myth because the internet BigTech has created wants consumers, not learners); after the inicial surprise I found a lot of resistance from the students when using the computers systematically. And I insist, we need research to prove that studying a lesson on a screen yields the same as studying it on paper, maybe the age and they way the transition is done are to be considered.
 
 Anyway I myself can't find an argument for digital interactive atomic learning resources independent from a constructivist perspective.
 
 **---HF**: Oh, pdf format is definitely a degradation over paper textbooks. Think about the way you can interact with a paper textbook: book marking with colored tags, handwritten notes, looking at several pages at once with your fingers used as temporary bookmarks. And also paper textbooks are extremely ubiquitous, extremely resistant to physical stress. The way a Dynabook user will interact with a pdf document will have to be thought with a lot of attention in the details.
 
-It is likely that some pdf textbook could not be modified, nor routed with its source counter part you can edit on the Dynabook. It really depends on local policy regarding the selected textbooks. Teachers also have the freedom to design their own documents, as complementary resources to the textbook. I don't believe too in atomic resources found there and there, at least for the core pedagogical documentations, of course it does not discard supplementary resources for specific needs. If a Dynabook is to be deployed, provide the digital textbooks, if not, stick to the paper textbook, after all we have been just fine for decades like that.
+It is likely that some pdf textbook could not be modified, nor routed with its source counter part you can edit on the Dynabook [jr: I don't understand: routed? rooted?]. It really depends on local policy regarding the selected textbooks. Teachers also have the freedom to design their own documents, as complementary resources to the textbook. I don't believe too in atomic resources found there and there, at least for the core pedagogical documentations, of course it does not discard supplementary resources for specific needs. If a Dynabook is to be deployed, provide the digital textbooks, if not, stick to the paper textbook, after all we have been just fine for decades like that.
 
-Regarding a standard workflow, as observed in my school, I believe in pdf document as resources produced by the teacher or taken from the textbook, imported as a digital paper document and enriched with handwritten annotation and dynamic knowledge models if appropriate. Those enriched pdf will be short lived resources, produced for a given context of teaching.
+Regarding a standard workflow, as observed in my school, I believe in pdf documents as resources produced by the teacher or taken from the textbook, imported as a digital paper document and enriched with handwritten annotation and dynamic knowledge models if appropriate. Those enriched pdf's will be short lived resources, produced for a given context of teaching.
 
-Therefore, the digital paper document is to be an important part of the Dynabook app that need to be carefully designed. Without a doubt, it will evolve in several iterations.
+Therefore, the digital paper document is to be an important part of the Dynabook app that needs to be carefully designed. Without a doubt, it will evolve in several iterations.
 
 Regarding the consumer behavior of the students, as professionals of the domain, it is our duty to expose them to meaningful and educative use cases of the computer and network. Wims is an excellent example.
 
+**---JR**: It's obvious we agree, we are speaking of free dynamic modifiable resources, it's your usage of *pdf's* and *textbooks* that was ambiguous, I think the point is clear now. 
 
 # Software
 
