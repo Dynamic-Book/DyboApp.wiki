@@ -108,21 +108,20 @@ The Dynabook's aim is to be the cash register of education. In that sense, I wan
 
 **---JR**: So, your proposal is not an updated OLPC Dynabook, that's clear now. Can you speak about the RISC V architecture you mentioned? Is it powerful enough? Have you tried it?
 
-**---HF**: I mentioned RISC V because this is to my understanding the closest architecture to free software. Nevertheless, the [OpenSmalltalk VM](https://opensmalltalk.org/) is not yet optimized for this architecture, Arm architecture is. But it does not really matter, we will iterate with prototype using existing nano computer as Raspberry PI 5.
+**---HF**: I mentioned RISC V because this is to my understanding the closest architecture to free software. Nevertheless, the [OpenSmalltalk VM](https://opensmalltalk.org/) is not yet optimized for this architecture, Arm architecture is. But it does not really matter, we will iterate with prototypes using existing nano computers as the Raspberry PI 5.
 
-Beyond the nano computer is the case. Does it need to be super light? I don't think so. A 4 kg weight could be acceptable as it will replace most things in the backpack. Could then the case be integrated to the back pack?
+Apart from choosing the nano computer there is the issue of the case. Does it need to be super light? I don't think so. A 4 kg weight could be acceptable as it will replace most things in the backpack. Could then the case be integrated to the back pack?
 
 As we have no choice but to enter a sustained world, should not the case be made of wood? Which wood is resistant enough? For the same reason, it should be assembled locally, to make it even easier to fix when broken.
 
-What about the battery? We certainly does not want a battery pack hard to repair but instead a set of individual cylindrical battery cell which can be replaced individually when damaged.
+What about the battery? We certainly do not want a battery pack hard to repair but instead a set of individual cylindrical battery cells which can be replaced individually when damaged.
 
-The autonomy of the Dynabook should be to the minimum half of a school day but 8h of autonomy will be optimal. This raise the question of the display, dual, it will be an ogre on the energy. Will e-ink be an option, or dual bw/color screen as in the OLPC for lower power consumption?
-
+The autonomy of the Dynabook should be as a minimum half of a school day but 8 hours of autonomy would be optimal. This raises the question of the dual display, it will be an energy hog. Will e-ink be an option, or dual bw/color screen as in the OLPC for lower power consumption?
 
 
 ## The Cash Register metaphor
 
-**---JR**: So let's speak of the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash register machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task specialized device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school or would additional more generic ones be necessary? Would it respond to all the needs of the students and the teachers of would they also have to take to school their computers or their smartphones?
+**---JR**: Let's speak a bit more about the **cash register** metaphor. If I understand, you propose to create a tool that does one task and does it well. But that's not the trend of the times for hardware (software is another world here and the principle should be considered): digital cash register machines do more than just add numbers, they keep registers and print tickets now; smartphones are no longer simply phones, they are complete computers plus cameras, audio recorders, gps devices, music players... Why a single-task specialized device? Would it be much cheaper? No, unless economy of scale is achieved. Would it be the only device to be used in a school or would additional more generic ones be necessary? Would it respond to all the needs of the students and the teachers of would they also have to take to school their computers or their smartphones?
 
 **---HF**: Nowadays cash registers are indeed involved in all the associated tasks to make consumer retails more efficient. So should the Dynabook. This is the exact point of my metaphor.
 
@@ -336,9 +335,11 @@ Do you stick to them? No nuances?
 
 **---JR**: My view: handwriting is an important plus, free modifiable resources is a must (GNU, CC), and the *teacher* point of view (is it better?) is a pedagogical issue: the process is teaching/learning in a formal context, the school. Nothing especially new so far, but good to remind. What is original is the emphasis on free hardware and on the idea of the teachers and maybe the students going deep into how the educational resource was built. The common attitude of a teacher before a free resource is  'is this resource useful for my lesson plan?', 'how can I use it?', 'do I have to modify it and is it easy to do that?'. There are thousands of free resources, only some are knowledge models, OK, but what is your experience with your colleagues, are they ready to take the dive beyond reuse? And are teachers expected to go beyond reuse? I don't know if this makes the Dynabook a very niche project.
 
-**---HF**: It will be a niche project if Dynabook was only about dynamic knowledge model. Based on my experience with young students scripting Dr.Geo dynamic knowledge model, for teacher editing and testing an existing text script will be as easy as editing a libreoffice document, may be even easier. More broadly, your questions echo to the computer literacy in our modern IT society, and the Dynabook try to address it in its fundamental conception by easing the access to computing.
+**---HF**: It would be a niche project if Dynabook were only about dynamic knowledge models. Based on my experience with young students, ["scripting Dr.Geo dynamic knowledge models" - jr: is this necessary here?], for a teacher to edit and test an existing text script would be as easy as editing a libreoffice document, may be even easier. More broadly, your questions echo the computer literacy in our modern IT society, and the Dynabook tries to address it in its fundamental conception by easing the access to computing.
 
 One question you have not asked is who will develop the dynamic knowledge model which is fundamentally much more difficult than scripting a dynamic knowledge model.
+
+**---JR**: I haven't asked because I'm afraid I know the answer - you, for the moment. A project like this needs the support of an organization to finance the hardware development and to write the code necessary to show the teachers that it pays to use the Dynabook. How many knowledge models are available so far, how many scripts, for how many different subjects? How many training offers for the teachers? How many examples of successful use in the classroom? Who will confront the BigTech lobbyists at the institutions and the staff rooms? They have finished, flashy solutions. Our solutions may be nearer the *fundamental conception* and are philosophically superior, but have an additional condition, they have to be usable and sufficient, and convincing. I understand that things have to start from a beginning, but the rest of the steps have to be seen down the road.
 
 ______________________________________________________________________
 
