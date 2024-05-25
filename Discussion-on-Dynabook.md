@@ -125,7 +125,7 @@ The autonomy of the Dynabook should be as a minimum half of a school day but 8 h
 
 **---HF**: Nowadays cash registers are indeed involved in all the associated tasks to make consumer retails more efficient. So should the Dynabook. This is the exact point of my metaphor.
 
-The Dynabook will not do only one task. I described the core tool of the Dynabook, the Dynabook app, whose objective is to replace the paper notebook, school textbook, binder, etc. as used today in the classroom. I see no reason a learner could not use [Wims](wims.univ-cotedazur.fr) or [LibreOffice](libreoffice.org) with the Dynabook.
+The Dynabook will not do only one task. I described the core tool of the Dynabook, the Dynabook app, whose objective is to replace the paper notebook, school textbook, binder, etc. as used today in the classroom. I see no reason a learner could not use [Wims](http://wims.univ-cotedazur.fr) or [LibreOffice](http://libreoffice.org) with the Dynabook.
 
 **---JR**: So obviously I misunderstood you. You write
 
