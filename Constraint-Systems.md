@@ -7,3 +7,6 @@
 
 ## Thinglabs
 * [Thinglab -- A Constraint Oriented Simulation Laboratory](https://constraints.cs.washington.edu/ui/thinglab-tr.pdf), A. Borning, 1979
+
+## Cassowary
+* [Cassowary -- A constraint solving Toolkit](https://constraints.cs.washington.edu/cassowary), A. Borning, G. Badros. Smalltalk version in public domain. See also http://www.squeaksource.com/Cassowary.html
