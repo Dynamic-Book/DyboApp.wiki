@@ -6,7 +6,7 @@
 * [30 Years after Sketchpad: Relaxation of Geometric Constraints Revisited](https://drive.google.com/file/d/1_eBuBPIw7kI5him1ifIf3nB-i45gPVBz/view?usp=drive_link)
 
 ## Thinglabs
-* [Thinglab -- A Constraint Oriented Simulation Laboratory](https://constraints.cs.washington.edu/ui/thinglab-tr.pdf), A. Borning, 1979
+* [Thinglab -- A Constraint Oriented Simulation Laboratory](https://constraints.cs.washington.edu/ui/thinglab-tr.pdf), A. Borning, 1979. See also https://wiki.squeak.org/squeak/607
 
 ## Cassowary
 * [Cassowary -- A constraint solving Toolkit](https://constraints.cs.washington.edu/cassowary), A. Borning, G. Badros. Smalltalk version in public domain. See also http://www.squeaksource.com/Cassowary.html
