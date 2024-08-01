@@ -13,4 +13,5 @@ Here are identified software of interest written in Smalltalk. Those packages co
 
 ### Cassowary
 * [Cassowary -- A constraint solving Toolkit](https://constraints.cs.washington.edu/cassowary), A. Borning, G. Badros. Smalltalk version in public domain. See also http://www.squeaksource.com/Cassowary.html
-    Ported to Cuis, visit https://github.com/hilaire/dynabook
+
+    **Ported to Cuis**, visit https://github.com/hilaire/dynabook
