@@ -12,6 +12,7 @@ Design a virtual keyboard operable with fingers, stylus or mouse pointer.
     * A Cuis Morph representing a virtual keyboard or a gateway between the host virtual keyboard and Cuis.
     * Examples of use cases.
     * A memoir discussing the pro and the cons of the developed approach and possible further development.
+## Research on handwriting
 ## Objects Persistence
 ## Dynamic Knowledge Models
 
