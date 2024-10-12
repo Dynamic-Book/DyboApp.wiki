@@ -1,0 +1,9 @@
+## PDF import
+Use CLI tools to process the conversion of a PDF document to a collection of JPEG bitmap. The **popper-utils** package provides the appropriate tools to be executed in a host shell command.
+
+pdfcairo or pdftoppm
+
+To extract page 10 as JPEG with quality at 90%, on a file named math-010.jpg:
+```bash
+pdftocairo -jpeg -jpegopt quality=90 -f 10 -l 10 Mathematiques.pdf  math
+```
