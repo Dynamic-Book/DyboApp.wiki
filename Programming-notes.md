@@ -7,3 +7,6 @@ To extract page 10 as JPEG with quality at 90%, on a file named math-010.jpg:
 ```bash
 pdftocairo -jpeg -jpegopt quality=90 -f 10 -l 10 Mathematiques.pdf  math
 ```
+
+## Mouse coordinates from Bash
+while true; do clear; xdotool getmouselocation; sleep 0.1; done
