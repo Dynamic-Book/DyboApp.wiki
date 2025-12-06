@@ -1,5 +1,5 @@
 ## PDF import
-Use CLI tools to process the conversion of a PDF document to a collection of JPEG bitmap. The **popper-utils** package provides the appropriate tools to be executed in a host shell command.
+Use CLI tools to process the conversion of a PDF document to a collection of JPEG bitmap. The **poppler-utils** package provides the appropriate tools to be executed in a host shell command.
 
 pdftocairo or pdftoppm
 
