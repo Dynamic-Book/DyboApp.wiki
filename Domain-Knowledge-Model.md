@@ -1,5 +1,9 @@
 # General principle
 
+# Internal architecture
+- A DKM depends on the `DKM-Core` package, it provided the abstract class `DKMPresenter`.
+- A DKM should be implemented with the MVP pattern (Model-View-Presenter)
+
 # Technical TODO
 Describe the technical structure of a DKM in the Host system, particularly its files organization.
 
