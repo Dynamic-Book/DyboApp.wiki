@@ -1,6 +1,8 @@
 # General principle
 
 # Technical TODO
+Describe the technical structure of a DKM in the Host system, particularly its files organization.
+
 - Directory nomenclature per teaching domains, topics. For example, `Physics/Thermodynamic/GasSimulation`, `Mathematics/Geometry/InteractiveGeometry`.
 - One DKM, one Cuis package
 - Each DKM is in its own directory with its related data:
