@@ -17,3 +17,4 @@ Physics/Thermodynamic/GasSimulation/
 ```
 - A DKM may depends on one or more `CuisFrench.pck.st`, `CuisSpanish.pck.st` packages to provide user programming with localized messages and classes. The localized versions of the messages specific to the DKM itself must be provided in the DKM package itself, in a dedicated category or subclass of its Presenter class. (i.e. DSL-French, DSL-Spanish, etc.).
 - The `version` file informs the version of the DKM DSL. Better in the form of a date stamp `2025-12-07`. Its objective is to ensure compatibility between user script and a DKM package.
+- When the user first starts its DyboApp environment, it installs the DKM he wants to use. The DKMs are installed from theirs respective directory.
