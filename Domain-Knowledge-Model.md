@@ -14,3 +14,4 @@ Physics/Thermodynamic/GasSimulation/
    i18n/po/GasSimulation.pot
    i18n/po/fr.po
 ```
+- each DKM may depends on one or more `CuisFrench.pck.st`, `CuisSpanish.pck.st` packages to provides user programming with localized messages. The localized versions of the messages specific to the DKM itself must be provided in the DKM package itself, in a dedicated category of its Presenter class. (i.e. DSL-French, DSL-Spanish, etc.).
