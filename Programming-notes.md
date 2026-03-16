@@ -10,10 +10,10 @@ pdftocairo -jpeg -jpegopt quality=90 -f 10 -l 10 Mathematiques.pdf  math
 
 ## Number of pages of a PDF document
 ```bash
-pdfinfo textbook1.pdf | grep Pages | cut -d: -f2
+pdfinfo textbook1.pdf | grep Pages | cut -d: -f2 | sed s/\ //g
 ```
 
-Trimming of the blank spaces are needed in the output. 
-
 ## Mouse coordinates from Bash
+```bash
 while true; do clear; xdotool getmouselocation; sleep 0.1; done
+```
